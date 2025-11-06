@@ -1,0 +1,2449 @@
+{
+  "id": "pmp-exam-full",
+  "name": "PMP Exam Full",
+  "totalQuestions": 166,
+  "timeLimit": 230,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which two actions should a project manager consider while launching a new virtual team? (Choose two)",
+      "options": [
+        "Verify if team members are on more than one team and cannot devote enough time to this team",
+        "Recruit the best resources within the organization to be part of the virtual team",
+        "Evaluate the project manager's own strengths and weaknesses as a virtual team leader to identify avoidable pitfalls",
+        "Establish in the beginning, how progress will be monitored and the best means for communicating progress",
+        "Identify the types and quantities of resources required for each work package or activity"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Q1: \nThe Correct Answer Is:  \n1- Establish in the beginning, how progress will be monitored and the best means for communicating \nprogress.  \n2- Verify if team members are on more than one team and cannot devote enough time to this team.  \nVery Important Question for the real exam!",
+      "domain": "Resource"
+    },
+    {
+      "id": 2,
+      "question": "During project execution, one of the key project team members needs to take an unexpected leave of  absence. The project is ahead of schedule and under budget.   Which two actions should the project manager take initially to resolve this problem? (Choose two)",
+      "options": [
+        "Reassign responsibilities across the remaining members using the available float for training",
+        "Check the project's responsibility assignment matrix (RAM) to determine which activities will be affected",
+        "Check if the team member's activities are sufficiently documented to facilitate handover",
+        "Obtain the project sponsors support to replace the team member on leave",
+        "Check the risk register for a prepared response to a resource being suddenly unavailable."
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "The correct answer Is :  \n1- Check the risk register for a prepared response to a resource being suddenly unavailable.  \n2- check the project's responsibility assignment matrix (RAM) to determine which activities will be \naffected.  \n \n \n  \nPMP Test Bank",
+      "domain": "Risk"
+    },
+    {
+      "id": 4,
+      "question": "An agile team has been struggling to keep up with the planned pace, which is frequently resulting in  sprint failures What should the project manager do to help avoid this situation in the future?",
+      "options": [
+        "Ask the project sponsor to approve overtime to compensate for the lack of performance while adjusting the plan",
+        "Switch to a Kanban approach, implementing features on a first -come, first -serve basis, fostering a sustainable pace",
+        "Review the velocity of the team over the last several sprints and adjust the plan accordingly",
+        "Replace junior team members with more experienced ones and negotiate the project scope to compensate for the budget gap"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "The correct answer is:  \nReview the velocity of the team over the last several sprints and adjust the plan accordingly.",
+      "domain": "Agile"
+    },
+    {
+      "id": 6,
+      "question": "During a project, a project manager realizes that a new stakeholder is interested in the project and  wants to ensure the stakeholder is fully aware of the goals, objectives, and risks of the project. As a  project manager, what should you do to enhance the success of the project?",
+      "options": [
+        "Share the project status reports with the new stakeholder",
+        "Update the stakeholder engagement plan",
+        "Add the new stakeholder to the communications management plan",
+        "Schedule a meeting with the new stakeholder"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "The correct answer Is  \nUpdate the stakeholder engagement plan.  \nKeyword ( a project manager realizes) so the project manager already classified the stakeholders that he \nis an interested stakeholder. so the next step is to Update the stakeholder engagement plan based on \nhis needs, expectations, interests, and potential impact on the project to enhance the success of the \nproject",
+      "domain": "Risk"
+    },
+    {
+      "id": 8,
+      "question": "A defect is identified during user acceptance testing that could significantly impact the system's  performance. The project team has advised that this defect puts the delivery date at risk. Which risk  management process should be performed?",
+      "options": [
+        "Monitor Risks, to install system performance monitoring tools and update the risk register",
+        "Perform Qualitative Risk Analysis, to assess the extent of the system performance impact",
+        "Plan Risk Responses, to outline the possible options to bypass the system performance issue",
+        "Perform Quantitative Risk Analysis, to outline the details of the system performance issues PMP Test Bank"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "The correct answer is: Perform Qualitative Risk Analysis, to assess the extent of the system performance \nimpact  \nEasy Question.  \nAfter Identifying the risk, the next process Is to Perform Qualitative Risk Analysis  \nThe Perform Qualitative Risk Analysis process should be performed before the Quantitative Risk Analysis \nand plan risk response process.  \nVery Important question for PMP Real Exam!",
+      "domain": "Risk"
+    },
+    {
+      "id": 9,
+      "question": "A project manager has been assigned to a new digital product line, which the company hopes will boost  their revenue. The product is complex and requires customer feedback to continually refine the product  The project is being handled by across -functional a gile team. What should the project manager do to  ensure value is delivered quickly?",
+      "options": [
+        "Plan the project to deliver value incrementally with regular releases",
+        "Request a budget increase to pay the subject matter experts (SMEs) moreover time",
+        "Identify tasks that can run in parallel to deliver the project faster",
+        "Ask the project sponsor to provide additional resources to fast -track the project."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "The correct answer Is: Plan the project to deliver value incrementally with regular releases.  \nOne means of delivering value sooner rather than later is via incremental delivery. Early and regular \nincremental releases lead to higher customer value and an increased market share. Dividing the product \ninto increments* enables parts or elements of the p roduct to be in the hands of customers prior to full \ndelivery of the product.",
+      "domain": "Agile"
+    },
+    {
+      "id": 10,
+      "question": "A major issue about conflicting priorities has been highlighted by the project team with regard to a few  stakeholder requirements. What should the project manager do?",
+      "options": [
+        "Prioritize other items for the team and deal with the conflicting requirements later",
+        "Escalate to the project management office(PMO) and request a solution for the requirements",
+        "Negotiate a common agreement with the involved stakeholders regarding the requirements",
+        "Allow the project team to decide what is the most appropriate requirement to follow."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Negotiate a common agreement with the involved stakeholders regarding the requirements  \n \nPMP Test Bank",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 11,
+      "question": "A project manager is reviewing the lessons learned for a historical project. The review identifies that the  client's engineer was adamant that they review all changes, even those not identified in the contract.  How should the project manager deal with this  when planning the project?",
+      "options": [
+        "Update the project risk register to identify this risk and describe how to mitigate the issue",
+        "Ensure the change management plan highlights this requirement to prevent future issues",
+        "Talk with the client to ensure they are aware of the change management procedure",
+        "Update the project charter with this information regarding change management"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "The correct answer Is: Ensure the change management plan highlights this requirement to prevent \nfuture Issues",
+      "domain": "Procurement"
+    },
+    {
+      "id": 12,
+      "question": "A project team needs to follow regulatory compliance guidelines that are mandatory for the project.  What should the project manager do to ensure compliance adherence?",
+      "options": [
+        "Assign a project team member to ensure compliance",
+        "Assess compliance when there is time in the project",
+        "Review compliance adherence at the end of the project.",
+        "Include compliance within the development tools"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Assign a project team member to ensure compliance",
+      "domain": "Resource"
+    },
+    {
+      "id": 13,
+      "question": "A complex project is in the execution phase. A key stakeholder who is new to the project has not been  approving project deliverables, which could impact the overall progress. What should the project  manager do next?",
+      "options": [
+        "Facilitate a brainstorming session to find potential workarounds",
+        "Capture this in the issue log and escalate it to the project sponsor.",
+        "Meet with the stakeholder to understand what is causing the delays.",
+        "Discuss the need to influence this stakeholder with the sponsor."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Meet with the stakeholder to understand what is causing the delays.  \n  \nPMP Test Bank",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 14,
+      "question": "A key team member informs the project manager that they have been accepted to a master's degree  program. The team member explains that the first semester of the master's program will coincide with  the last phase of the project.   What should the project manager do?",
+      "options": [
+        "Ask the team member to delegate some of their tasks to another colleague during the last phase of the project",
+        "Assess the team member's commitment to the master's program and its impact on project performance.",
+        "Suggest the team member postpone their enrollment in the master's program until the project is completed",
+        "Ask the team member to inform human resources(HR) about their enrollment in the master's program"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Assess the team member's commitment to the master's program and Its impact on project \nperformance.  \nQuestion (15]  \nAn organization imports many of the materials for a product build. Due to global shipping delays, some \nof the essential materials have yet to arrive. resulting in the inability to finish building the product for \nthe upcoming release. The project manager is meeting with stakeholders to discus s options. What \nshould the project manager recommend?  \na) Meet with the engineering team to manufacture the materials in -house  \nb) Update the project management plan, factoring in furloughs of the assembly team to reduce \nexpenses  \nc) Request marketing to launch an advertising campaign for the product that IS currently in stock  \nd) Explore if the materials could be supplied locally and obtained on time.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 16,
+      "question": "Two teams are engaged in a global project. After the first release, many issues were identified on the  product, which could easily have been avoided with better communication. What should the project  manager do?",
+      "options": [
+        "Improve the Email system to provide better availability and quality in order to increase communication",
+        "Have team ambassadors from each location travel to the other in order to facilitate communication and minimize issues",
+        "Facilitate a meeting with both teams so that they can agree on the issues and propose solutions that work for both teams PMP Test Bank",
+        "Improve the videoconferencing system to provide better availability and quality in order to increase communication"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "An Interactive model of communication is the best communication method to solve probiems.  \nThe project manager should facilitate a meeting with both teams so that they can agree on the Issues \nand propose solutions that work for both teams",
+      "domain": "Resource"
+    },
+    {
+      "id": 17,
+      "question": "]   A new development project is about to start, and the project manager knows that a high -proof customer  makes very specific and frequent requests in all sprints. This project will demand contract coordination  with third parties, and the   project manager must find a better way to manage customer and partner expectations. What strategy  should the project manager use?",
+      "options": [
+        "Focus on the implementation of software as a service solution for the customer",
+        "Specify the scope and features to be deployed in the contract clearly",
+        "Work very closely with the customer and third parties to meet their needs",
+        "Change the marketing and product management definitions to meet stakeholder needs"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Work very closely with the customer and third parties to meet their needs",
+      "domain": "Agile"
+    },
+    {
+      "id": 18,
+      "question": "A project's business case was just approved and the project manager is creating the benefits  management plan. It is unclear how the benefits from the project align with the organization's vision.  What should the project manager do  first to verify alignment?",
+      "options": [
+        "Consult with the project team members to gain their opinions",
+        "Ask the project team to delay the kick -off while resolving the concern",
+        "Meet with the project sponsor to obtain more information.",
+        "Request a copy of the project assumptions log for more insight"
+      ],
+      "correctAnswer": [],
+      "explanation": "To verify alignment with the organization's vision, the project manager should Meet with the project \nsponsor to obtain more information.  \nThe project sponsor is the best one who has information about the organization's vision and the project \nobjectives.  \n  \nPMP Test Bank",
+      "domain": "General"
+    },
+    {
+      "id": 19,
+      "question": "A company has undertaken a large transformation project in preparation for the changing economy.  During the planning of the transformation project, the key resource from human resources(HR) refuses  to approve the proposed   project plan. What should the project manager do to gain an understanding of the cause for the  resource's refusal?",
+      "options": [
+        "Speak with their colleague.",
+        "Speak directly with the resource",
+        "Organize a team meeting",
+        "Communicate with their supervisor."
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "As a project manager, you should Speak directly with the resource to understand why he refuses to \napprove the proposed project plan",
+      "domain": "Resource"
+    },
+    {
+      "id": 20,
+      "question": "A project manager has been assigned to a project where the budget is very tight. Incurring extra costs is  not an option. What should the project manager do to manage this situation?",
+      "options": [
+        "Monitor the budget for the project continually and anticipate any issues if possible",
+        "Ask the accounting department to forward all project expenses to the project manager's email",
+        "File a change request to make the customer billable for all extra costs incurred for the project",
+        "Ask the project rosoures to firish thair assignmants in less timo than originaly plannec"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Monitor the budget for the project continually and anticipate any Issues if possible",
+      "domain": "Cost"
+    },
+    {
+      "id": 21,
+      "question": "A certain stakeholder keeps asking for changes to the project scope that are not consistent with the  original project requirements. One of the changes was requested one month before the project launch  date. This change is projected to cause significant pro ject delays. What should the project manager do?",
+      "options": [
+        "Submit a change request to the change control board (CCB).",
+        "Continue with the launch date as per the approved project management plan.",
+        "Inform the project steering committee about the project delay risk.",
+        "Update the change management document."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Keyword ( changes to the project scope - cause significant project delays) .. The project manager should \nSubmit a change request to the change control board (CCB) for reviewing and approval.  \n  \nPMP Test Bank",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 22,
+      "question": "]   You are a project manager in a construction project. The project is ahead of schedule and under budget.  A key stakeholder then suggests a change to include a value -added feature that wouldn't impact project  schedule and cost. What should you do next?",
+      "options": [
+        "Update the project management plan to include the new feature.",
+        "Advise the stakeholder that changes shouldn't be implemented when a project is behind schedule",
+        "Evaluate the change's impact with the team.",
+        "Advise the stakeholder that, since the project is under budget, the feature will be added"
+      ],
+      "correctAnswer": [],
+      "explanation": "The change does not impact the schedule and cost but the project manager should Evaluate the \nchange's impact with the team on other project constraints...",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 23,
+      "question": "The change control board just approved a change request to modify one of the major deliverables. In  which process will this change be implemented?",
+      "options": [
+        "Direct and Manage Project Work",
+        "Monitor and Control Project Work",
+        "Perform Integrated Change Control",
+        "Close Project or Phase"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "An approved change request for corrective actions, preventive actions, and defect repairs will be \nimplemented in the Direct and Manage Project Work process.",
+      "domain": "Scope"
+    },
+    {
+      "id": 24,
+      "question": "A project manager wants to measure velocity as the indicator of the agile team's progress. Which of the  following metrics is best for the project manager to use for this purpose?",
+      "options": [
+        "The number of iterations completed by the team per release",
+        "The number of user story points completed by the team per iteration",
+        "The number of user story points completed by the team per day",
+        "The number of story points planned to be completed in the next iteration"
+      ],
+      "correctAnswer": [],
+      "explanation": "Velocity Is typically calculated as the sum of story points sizes for the features actually completed during \nan iteration. Agile Practice Guide -PMI, Page(s) 61, 64  \n  \nPMP Test Bank",
+      "domain": "Agile"
+    },
+    {
+      "id": 25,
+      "question": "How often should retrospective meetings be held, and why?",
+      "options": [
+        "If the Development Team is delivering, retrospective meetings are not necessary",
+        "At the end of the project, because the lessons learned may be used on future projects.",
+        "At the end of each Sprint, because they enable the Development Team to inspect its processes, adapt them and thereby constantly improve.",
+        "Whenever the Development Team considers it necessary, since the team is self -organized."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "At the end of each Sprint, because they enable the Development Team to Inspect its processes, adapt \nthem and thereby constantly Improve.",
+      "domain": "Agile"
+    },
+    {
+      "id": 26,
+      "question": "]   What does NOT belong to the agile manifesto's main pillars?",
+      "options": [
+        "Working software over comprehensive documentation",
+        "Customer collaboration over contract negotiation",
+        "Processes over people",
+        "Individuals and interactions over processes and tools"
+      ],
+      "correctAnswer": [],
+      "explanation": "In Agile manifesto people and their Interactions are considered more valuable when compared to \nprocesses. PMI Agile Practice guide page, 08",
+      "domain": "Agile"
+    },
+    {
+      "id": 27,
+      "question": "Tracking project impediments in a Scrum project is whose primary responsibility?",
+      "options": [
+        "Developer",
+        "Functional Manager",
+        "Scrum Master",
+        "Development team"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "The coach of the development team and process owner in the Scrum framework. Removes obstacles, \nfacilitates productive events, and defends the team from disruptions.",
+      "domain": "Agile"
+    },
+    {
+      "id": 28,
+      "question": "]   Which of the following is NOT a typical artifact of the Scrum framework?",
+      "options": [
+        "Sprint backlog",
+        "Gantt chartI",
+        "Product backlog",
+        "Increments"
+      ],
+      "correctAnswer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "PMP Test Bank  \n Product backlog, Sprint backlog, and increments are a typical artifact of the Scrum framework. PMI Agile \npractice guide Page, 101",
+      "domain": "Agile"
+    },
+    {
+      "id": 29,
+      "question": "]   A project manager is working in a hybrid environment using both waterfall and agile frameworks Which  causes some confusion about who does what throughout   the project. What can the project manager do to help clear the confusion?",
+      "options": [
+        "Invite the project sponsor to the project kick -off meeting",
+        "Send out an email to the project team to clarify who is responsible for what as it arises",
+        "Develop the resource management plan by defining the roles and responsibilities.",
+        "Detail the roles and responsibilities in the project charter."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Develop the resource management plan by defining the roles and responsibilities.",
+      "domain": "Agile"
+    },
+    {
+      "id": 30,
+      "question": "You are a project manager in a construction project. The project team has a disagreement about the  tasks they are assigned. Disagreements between the team members created a reduction in performance  across the project. What tool or technique will you use to  address the team's issues?",
+      "options": [
+        "Recognition and rewards",
+        "Conflict management",
+        "Networking",
+        "Training"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Conflict management is the most appropriate answer to the question. Conflict management is a tool or \ntechnique used in the Manage Team process. When conflict is managed properly, it can lead to \nimproved productivity and working relationships. Confict shoul d be addressed early and privately using \na collaborative approach.",
+      "domain": "Resource"
+    },
+    {
+      "id": 31,
+      "question": "Unlike traditional managers, agile leaders:",
+      "options": [
+        "Solve problems for the team",
+        "Create working agreements",
+        "Handles uncertainties, risks, and changes",
+        "Enable team members to act"
+      ],
+      "correctAnswer": [],
+      "explanation": "Agile project management approach emphasizes servant leadership as a way to empower teams. Unlike \ntraditional managers, agile leaders encourage their teams to be self -organizing, self -directing, and \nempowered to make their own decisions. In other words, agile leaders enable their team members to \nact upon decisions the teams are making. Managers in an a gile environment practice servant leadership \nPMP Test Bank  \n by supporting and encouraging others in their endeavors so that they can perform at their highest level \nand continue to improve.",
+      "domain": "Agile"
+    },
+    {
+      "id": 32,
+      "question": "You will be leading an agile project. The goal of the project is to optimize organizational workflows and  reduce costs by at least 30%. Since everybody will be affected by this project, you need to consider a big  number of project stakeholders. During the prolect. you would need some business decisions to be  taken. Who  makes business decisions on agile projects?",
+      "options": [
+        "Product owner",
+        "Servant -leader",
+        "End customer",
+        "Functional managers"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Product owners make decisions on behalf of business stakeholders on Agile projects. [Agile Practice \nGuide, 1st edition, Page 41]",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 33,
+      "question": "]   _ can be defined as a technique to operate Scrum at scale for multiple teams working on the same  product, coordinating discussions of progress on   their inter -dependencies, and focusing on how to integrate the delivery of software, especially in areas  of overlap.",
+      "options": [
+        "Scrum of scrums",
+        "Scrum",
+        "Unified scrum",
+        "Large Scale Scrum (Less)"
+      ],
+      "correctAnswer": [
+        0,
+        1
+      ],
+      "explanation": "Scrum of scrums: A technique to operate scrum at scale for muitiple teams working on the same \nproduct, coordinating discussions of progress on their interdependencies, and focusing on how to \nintegrate the delivery of software, especially  \nIn areas of overlap. [Practice Gulde, 1st edition, page 154).",
+      "domain": "Agile"
+    },
+    {
+      "id": 34,
+      "question": "In the develop schedule process, _________  technique is used to provide a high level summary timeline  of the 3 -6 month schedule based on the product road map and the product vision for the product  evolution.",
+      "options": [
+        "Agile release planning",
+        "Root cause analysis",
+        "Data analysis",
+        "Project management information system"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "PMP Test Bank  \n Agile release planning is used in the develop schedule process to provide a high level summary timeline \nof the release schedule (3 -6) month based on the product roadmap and the product vision for the \nproduct evolution, it also determines the number of iter ations or sprints in the release, it also allows the \nproduct owner and team to decide how much needs to be developed and how much it will take to have \na releasable product.",
+      "domain": "Agile"
+    },
+    {
+      "id": 35,
+      "question": "The completion date for a critical milestone is approaching, but a shared team is unable to commit to  achieving it on schedule. What should the project manager do to meet the milestone date?",
+      "options": [
+        "Request the additional resources.",
+        "Approach the shared team's functional manager to request additional support.",
+        "Remind the shared team about the milestone's importance.",
+        "Ask the client to change the milestone date."
+      ],
+      "correctAnswer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Key word (a shared team) so the project manager is working in a weak matrix or functional organization. \nSO the project manager should approach the shared team's functional manager to request additional \nsupport. Option ( Remind the shared team about the mil estone's importance. ) not good action because \nthey already unable to commit to achieving it on schedule. Option (Request the additional resources.) \nnot correct because the project manager have no authority and should ask the functional manager for \nsupport . Option ( Ask the client to change the milestone date. ) not good practice in such situation",
+      "domain": "Schedule"
+    },
+    {
+      "id": 36,
+      "question": "]   Your project team works in two different buildings across the city. The team has been struggling to  perform effectively, morale is low and has a difficult time resolving problems. What would be the BEST  team development technique to resolve this issue?",
+      "options": [
+        "Rewards",
+        "Co-location",
+        "Mediation",
+        "Training"
+      ],
+      "correctAnswer": [],
+      "explanation": "Colocation involves placing many or all of the most active project team members in the same physical \nlocation to enhance their ability to perform as a team. Colocation strategles can include a team meeting \nroom, common places to post schedules, and other c onveniences that enhance communication and a \nsense of community.[PMBOK 6th edition, Page340 J  \n  \nPMP Test Bank",
+      "domain": "Schedule"
+    },
+    {
+      "id": 37,
+      "question": "]   You are managing a large construction project. Your project team works in two different buildings across  the city. You want to communicate the vision and inspire the project team to achieve high performance.  Which of the following skills help the project m anager?",
+      "options": [
+        "Political awareness",
+        "Emotional intelligence",
+        "Leadership",
+        "Feedback"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Successful projects require leaders with strong leadership skills. Leadership is the ability to lead a team \nand inspire them to do their jobs well. it encompasses a wide range of skills, abilities, and actions. \nLeadership is important through all phases of the project life cycle. There are multip le leadership \ntheories defining leadership styles that should be used as needed for each situation or team. it is \nespecially important to communicate the vision and inspire the project team to achieve high \nperformance.",
+      "domain": "Cost"
+    },
+    {
+      "id": 38,
+      "question": "The project Manager wants to capture information related to Roles and responsibilities and release,  training needs, resource calendar, recognition, and rewards.   Which of the following documents would be most appropriate?",
+      "options": [
+        "Project Team Assignments",
+        "Issue Log",
+        "Resource Management Plan",
+        "Project Management Plan"
+      ],
+      "correctAnswer": [
+        2,
+        3
+      ],
+      "explanation": "The resource management plan is the component of the project management plan  that provides \nguidance on how project resources should be categorized, allocated, managed, and released. The \nresource management plan  may include:  \nRoles and responsibilities - Project organization charts - Training. - Team development - Recognition plan",
+      "domain": "Resource"
+    },
+    {
+      "id": 39,
+      "question": "After a certain duration wherein team members have worked with each other, the team members have  begun to adjust themselves to other team members. Trust among the members has also increased. As  their project manager, you are pleased with this situation. Wh at will you do next?",
+      "options": [
+        "Bring them to the performing stage of the Tuckman ladder of team developmen",
+        "Bring them to a stage where conflicts are minimum",
+        "Bring them to a stage where you can begin delegating tasks to the team so that the projet is successful",
+        "Allow them to continue at this performance level and then release the team members once the project is ove r PMP Test Bank"
+      ],
+      "correctAnswer": [],
+      "explanation": ":   \nThe team is presently in the norming stage of the Tuckman ladder of team development. The next stage \nIs the performing stage.",
+      "domain": "Cost"
+    },
+    {
+      "id": 40,
+      "question": "When giving rewards, all of the following are appropriate guiding principles except:",
+      "options": [
+        "Rewards should satisfy the needs which are valued by the individual",
+        "Reward decisions may be made formally or informally",
+        "Rewards should consider cultural aspects",
+        "Rewards should be always based on overall team performance"
+      ],
+      "correctAnswer": [],
+      "explanation": "",
+      "domain": "General"
+    },
+    {
+      "id": 41,
+      "question": "During the execution phase, the project manager discovers that junior team member is struggling to  complete the assigned work and requires some additional guidance to get back on track.As a project  manager, what should you do?",
+      "options": [
+        "Remove the team member from the project.",
+        "Send the team member to additional training.",
+        "Arrange for coaching from senior project team member.",
+        "Instruct the team member to work overtime to meet deadline."
+      ],
+      "correctAnswer": [],
+      "explanation": "If a junior team member require some additional guidance, the project manager should first arrange for \ncoaching from senior project team member before the training. Very Important question for Real pmp \nexam",
+      "domain": "Cost"
+    },
+    {
+      "id": 42,
+      "question": "Which of the following techniques is the most effective form of conflict resolution on a project?",
+      "options": [
+        "Forcing",
+        "Smoothing",
+        "Reconciling",
+        "Collaborating PMP Test Bank"
+      ],
+      "correctAnswer": [],
+      "explanation": "Collaborating (or Problem Solving) Is a conflict resolution technique that incorporates multiple \nviewpoints, requires a cooperative attitude and open dialogue, and that typically leads to consensus and \ncommitment concerning how to resolve   the conflict.",
+      "domain": "General"
+    },
+    {
+      "id": 43,
+      "question": "You are a project manager who is in charge of an important project for your company.in your project,  there are frequent technical disagreements among team members and the lead. What conflict  management technique should the project manager use to resolve th is?",
+      "options": [
+        "Force/direct.",
+        "Withdraw/avoid.",
+        "Compromise/reconcile.",
+        "Collaborate /problem solve."
+      ],
+      "correctAnswer": [],
+      "explanation": "Keyword (frequent technical disagreements) so the project manager should solve the proplem to reach \nto consensus. Collaborate/problem solve. Incorporating muitiple viewpoints and Insights from differing \nperspectives;requires a cooperative attitude and open  dialogue that typically leads to consensus and \ncommitment. This approach can result in a win -win situation.PMBOK 6th edition page, 349",
+      "domain": "Cost"
+    },
+    {
+      "id": 44,
+      "question": "Which of the following documents establish the team values, agreements, and operating guidelines for  the team?",
+      "options": [
+        "Stakeholder register",
+        "Project charter",
+        "Resource management plan",
+        "Team charter"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "The team charter Is a document that establishes the team values, agreements, and operating guidelines \nfor the team..  \n  \nPMP Test Bank",
+      "domain": "Resource"
+    },
+    {
+      "id": 45,
+      "question": "Henry is a project manager has assigned to manage a new project. The project needs resources with  specific skills from various organization departments. Henry must identify and agree on avallable  internal human resources, and hire external experts because most organization staff are already  assigned to other projects.   What should henry use first to obtain resources?",
+      "options": [
+        "Negotiation skills.",
+        "Resource Traceability Matrix",
+        "Acquisition skills.",
+        "Interpersonal and team assessment tools"
+      ],
+      "correctAnswer": [],
+      "explanation": "An Interpersonal and team skill that can be used for Acquire Resources process is negotiation. Many \nprojects need to negotiate for required resources. The project manager need to negotiate with: * \nFunctional managers. Ensure that the project receives the b est resources possible in the required \ntimeframe and until their responsibilities are complete. * Other project management teams within the \nperforming organization. Appropriately assign or share scarce or speciallzed resources. * External \norganizations and  suppliers. Provide appropriate, scarce, specialized, qualified, certified, or other \nspecific team or physical resources. Special consideration should be given to external negotiating \npolicies, practices, processes, guidelines, legal, and other such criter ia. PMBOK 6th Page, 332",
+      "domain": "Resource"
+    },
+    {
+      "id": 46,
+      "question": "During a team meeting, your team members don't remain on topic and often interrupt each other. This  causes the meeting to take longer than planned. As a project manager, what should the project manager  do?",
+      "options": [
+        "Better manage the communication channels",
+        "Conduct the ground rules.",
+        "Co-locate the team members in a place which is suitable to team",
+        "Direct the meetings."
+      ],
+      "correctAnswer": [],
+      "explanation": "Ground rules, defined in the team charter are established to set clear expectations regarding acceptable \nbehavior by the project team members. So the project manager should Escalate ground rule to comply \nbt team members and remain  on topic and do not interrupt each other.  \n \n \n \n \n  \nPMP Test Bank",
+      "domain": "Cost"
+    },
+    {
+      "id": 47,
+      "question": "You are a project manager in a critical project for your organization. Your project sponsor has asked you  to finish the project early as soon as possible. As a project manager, to motivate your project team,  which of the following will you use?",
+      "options": [
+        "Perform quality assurance",
+        "Training",
+        "Recognition and rewards system",
+        "Reschedule baselines to finish the project early"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "As a project manager  , to motivate  your project  team to finish the project early . you should conduct the \nrecognition and rewards system .",
+      "domain": "Resource"
+    },
+    {
+      "id": 48,
+      "question": "You are a project manager managing a construction project. The project schedule is negatively impacted  due to one team member's performance. If the project's deliverables due date are approaching, what  should you do as a project manager?",
+      "options": [
+        "Schedule training sessions for the team member to optimize his performance.",
+        "Mentor the team member",
+        "Acquiring a more skilled resource.",
+        "Remove the team member from the project."
+      ],
+      "correctAnswer": [
+        0,
+        1
+      ],
+      "explanation": "Very Important question for the real PMP exam. Mentor the team member is the best option and will be \nthe first action to do. Schedule training sessions for the team member will take more time and the \nproject is impacted negatively",
+      "domain": "Schedule"
+    },
+    {
+      "id": 49,
+      "question": "Mark is managing an airport construction project. He is currently assessing stakeholder aspects like their  interests, rights, ownership, knowledge, and contributions.   What will be your preference of technique to work this out?",
+      "options": [
+        "Root cause analysis",
+        "Stakeholder engagement plan",
+        "Stakeholder mapping using salience model",
+        "Stakeholder analysis"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Stakeholder analysis results in a list of stakeholders and relevant information such as their positions in \nthe organization, roles on the project, \"stakes,\" expectations, attitudes (their levels of support for the \nproject), and their interest In Informatio n about the project. Stakeholders' stakes can include but are not \nlimited to a combination of interest, Rights, contribution and ownership.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 50,
+      "question": "PMP Test Bank    During the initiation phase, the project manager classifying a list of project stakeholders and discovers  an interested stakeholder with little authority. How should manage this stakeholder?",
+      "options": [
+        "Keep satisfied",
+        "Monitor",
+        "Keep informed",
+        "Manage Closely"
+      ],
+      "correctAnswer": [],
+      "explanation": "It's important for the real exam. The stakeholder Is interested in the project with little authority so you \nwill keep him informed.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 51,
+      "question": "You are a Project Manager for an infrastructure development project. An unidentified stakeholder is not  happy with your project performance. He has asked for some updates to perform on the project. As a  project manager, what should you do next?",
+      "options": [
+        "Analyze the impact of the request on the project",
+        "Implement the change",
+        "Update stakeholder register",
+        "Issue a change request to change control board (CCB) |"
+      ],
+      "correctAnswer": [],
+      "explanation": "Keyword (Unidentified stakeholder )  you should first update the stakeholder register.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 52,
+      "question": "Some stakeholders in your project are not responding appropriately to your strategies for them. Due to  this, you plan to investigate the reasons for this. What would be your best methodology for doing this?",
+      "options": [
+        "Root cause analysis",
+        "Stakeholder prioritization",
+        "Mind mapping",
+        "None of the above"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "A root cause analysis of the underlying reasons of stakeholder engagement levels will help work out a \ndifferent strategy to Improve the levels.  \n  \nPMP Test Bank",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 53,
+      "question": "When a new influential stakeholder joins the organization and will be responsible for a few aspects of  the project. What should the project manager do first to engage this stakeholder effectively?",
+      "options": [
+        "Submit a change request to update the stakeholder engagement plan",
+        "Schedule a meeting with the new project stakeholder",
+        "Update the RACI chart with the responsibilities of the new stakeholder",
+        "Revise the stakeholder engagement assessment matrix"
+      ],
+      "correctAnswer": [],
+      "explanation": "The Manage Stakeholder Engagement process is the process of communicating and working with \nstakeholders to meet their needs and expectations, address issues, and foster the appropriate \nstakeholder Involvement. in order to effectively manage the new stakeho lder's level of engagement, the \nproject manager must understand, among other things, the stakeholder's requirements and \nexpectations. Meeting with the stakeholder provides an opportunity for the project manager to \nestablish a relationship and gather the ne cessary information from the stakeholder to engage him \neffectively. Therefore, of the avallable options, the first thing for the project manager to do is meet with \nthe stakeholder to learn the stakeholder's requirements and expectations for the project. Th e incorrect \nanswer choices represent actions that may not be necessary, or the project manager does not have \nenough information to perform at this point.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 54,
+      "question": "Project team members are developing a document that describes values that are important to the  team's success such as sharing best practices, listening to each other with an open mind, and  communicating respectfully during meetings. Which of the following describes this document?",
+      "options": [
+        "Communication management plan",
+        "Resource management plan",
+        "Resource calendars",
+        "Team charter"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "The team charter Is a document that records the team values, agreements, and operating guidelines, as \nwell as establishing clear expectations regarding acceptable behavior by project team members.",
+      "domain": "Cost"
+    },
+    {
+      "id": 55,
+      "question": "]   After a high -level management meeting, the manager chairing the meeting asks the Project Manager to  document and communicate the action Items to all the stakeholders. The Project Manager Is part of a _   _ organization",
+      "options": [
+        "Balanced Matrix",
+        "Strong Matrix",
+        "Weak Matrix",
+        "Tight Matrix"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "PMP Test Bank  \n The Project Manager Is part of a weak matrix organization and is playing the role of project expeditor. \nThe project expeditor acts primarily as a staff assistant and communication coordinator. The expeditor \npersonally cannot make or enforce  decisions.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 56,
+      "question": "You are working with a couple of research associates to determine if Implementing a WIFI system in the  neighborhood is going to benefit residents. As part of this effort, you will be working with authorities to  get related government documents. Also, you w ill do an extensive survey on how people will be using  the system and create reports from the survey. What do you call this effort?",
+      "options": [
+        "A Survey",
+        "An Operation",
+        "A Project",
+        "A Research Study"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Every project generates a unique product, service, or result. This is a project because it is generating a \nunique result (knowledge and documentation) and it is temporary. Although not stated explicitly in the \nquestion description, the project time -constra ined or there Is a timeline wherein project tasks will be \nconsidered completed (I.e. WIFI system implemented, obtained government -related documents, survey \ncomplete, and reports created.)",
+      "domain": "General"
+    },
+    {
+      "id": 57,
+      "question": "Which of the following best describes the role of a project sponsor?",
+      "options": [
+        "Project Sponsor is responsible for managing the quality of deliverables",
+        "Project Sponsor is responsible for managing the project",
+        "Project Sponsor is responsible for providing funding for the project",
+        "Project Sponsor is responsible for identifying key stakeholders"
+      ],
+      "correctAnswer": [],
+      "explanation": "The project sponsor is not responsible for managing the project nor the quality of deliverables; it is the \nrole of the project manager. While the sponsor can ald in identifying key stakeholders, the key area a \nsponsor plays a part in is providing funding. The sponsor provides funding directly or indirectly and is \nresponsible for approving or denying the budget. The project sponsor is also generally the one who \napproves the Project Charter, but that is not mentioned in the question.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 58,
+      "question": "]   The business case documents the business needs and the cost -benefit analysis that justifies the project.  Which of the following best describes the responsibility of the project manager within the Project  business case?",
+      "options": [
+        "Development of the project business case",
+        "Update the business case at the end of each phase PMP Test Bank",
+        "The project manager may make recommendations to keep the project business case in alignment with the goals and objectives of the organization.",
+        "Making changes on the business case if necessary"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "The project manager does not update or modify the business documents since they are not project \ndocuments; however, the project manager may make recommendations to keep the project business \ncase in alignment with the goals and   objectives of the organization.",
+      "domain": "Cost"
+    },
+    {
+      "id": 59,
+      "question": "]   In your project meetings, you regularly find that project staff are nodding their heads but do not speak  much or ask questions. Which of the below training will help improve this situation?",
+      "options": [
+        "Active listening skills",
+        "Interpersonal skills",
+        "Body language training",
+        "Presentation skills"
+      ],
+      "correctAnswer": [],
+      "explanation": "",
+      "domain": "Resource"
+    },
+    {
+      "id": 60,
+      "question": "You are managing an agile software project. Previously you had managed only non -Agile projects. Which  type of meetings would you find to be unique to your current project compared to your earlier projects?",
+      "options": [
+        "Quality review meetings",
+        "Design meetings",
+        "Vendor performance review meetings",
+        "Sprint meetings"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Sprint meetings are unique to agile projects.",
+      "domain": "Agile"
+    },
+    {
+      "id": 61,
+      "question": "You are managing a multinational project with team members across different countries and varying  time zones. In this scenario, you wish to choose a communication media which is most efficient to  project requirements. What should be the most appropriate wa y to address this?",
+      "options": [
+        "explore communication tools available in the market, and ask for quotation exclusively for your project instead of using existing tool in the organization",
+        "Discuss the communication requirements and the available options with stakeholders to seek their inputs",
+        "Use a combination of communication technology as is done in your peer's project",
+        "Use the most cost effective technique, and involve everyone to explain its usage"
+      ],
+      "correctAnswer": [],
+      "explanation": "PMP Test Bank  \n It is important to have effective communication media in this project, especially considering the team is \nin different geographical locations and communication requirements are complex. It is best to take input \nfrom the stakeholders of the project and unde rstand their communication requirements before \nfinalizing a technique.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 62,
+      "question": "A portfolio manager informs the project manager that their project was terminated. The project  manager wants to inform the stakeholders and team members about this. To what document should the  project manager refer?",
+      "options": [
+        "Communication management plan.",
+        "Resources Management Plan",
+        "Change Management Plan.",
+        "Responsibility assignments matrix (RAM)."
+      ],
+      "correctAnswer": [],
+      "explanation": "Keyword (Inform) The project manager should refer to the communication management plan  to inform \nthe stakeholders  and team members about the project's termination decision. Because the \ncommunication management plan includes  who & when & why should send the Information.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 63,
+      "question": "A project manager joins a global project that will be supported by virtual teams in different time zones.  How should the project manager share information in this situation?",
+      "options": [
+        "Communicate the work breakdown structure(WBS) to the virtual team members.",
+        "Employ project communication and technical tools to adapt to the virtual teams.",
+        "Use the resource breakdown structure (RBS) to set up the virtual teams.",
+        "Review the responsibility assignments matrix (RAM) to understand the virtual teams' roles"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "The Project manager will share Information by Employ project communication and technical tools to \nadapt to the virtual teams. The other options (RAM - WBS - RBS ) are not useful in this situation.",
+      "domain": "Scope"
+    },
+    {
+      "id": 64,
+      "question": "]   A project is terminated early, and the project manager sends the final project report to relevant  stakeholders. A finance manager is Interested in understanding the impact and requests a copy of the  report. What should the project manager do?",
+      "options": [
+        "Send the report to the finance manager.",
+        "Review the stakeholder engagement plan and act accordingly.",
+        "Check the communication management plan and act accordingly.",
+        "Don't send the report since the project was prematurely terminated."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "PMP Test Bank  \n The project manager should Check the communication management plan and act accordingly because it \ncontains Stakeholder communication requirements and Persons or groups who will receive the \ninformation.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 65,
+      "question": "What is the difference between a predictive lifecycle and an adaptive lifecycle?",
+      "options": [
+        "Predictive lifecycle is plan -driven; adaptive lifecycle is change -driven.",
+        "The predictive follows the same pattern for each iteration and the adaptive lifecycle changes its approach based upon performance growth of the project results.",
+        "There is no difference",
+        "Predictive lifecycle forecasts project completion; adaptive lifecycle completes the project when the money runs out."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Predictive lifecycle is plan -driven; adaptive lifecycle Is change -driven.",
+      "domain": "General"
+    },
+    {
+      "id": 66,
+      "question": "After conducting data analysis, a project manager determines the cause and degree of variance relatives  to the approved scope. What should the project manager do next?",
+      "options": [
+        "Updates the scope management plan.",
+        "Change the performance measurement baseline.",
+        "Revise the scope baseline.",
+        "Decide if a corrective or preventative action is required."
+      ],
+      "correctAnswer": [],
+      "explanation": "Important aspects of project scope control include determining the cause and degree of varlance  \nrelative to the scope baseline and deciding whether corrective or preventive action is required",
+      "domain": "Schedule"
+    },
+    {
+      "id": 67,
+      "question": "]   A Project Manager has delivered a major deliverable of the project. The customer comes back a week  after the release saying that he is not entirely satisfied with the deliverable. What should the Project  Manager do NEXT?",
+      "options": [
+        "Talk to the Senior Manager to discuss the customer concern and resolution",
+        "Continue with the next deliverable as the project has to be finished on time",
+        "Do a scope verification of this deliverable to check if it satisfies project objectives",
+        "Ensure that the next deliverables have the features that the customer specified and exceed his expectations"
+      ],
+      "correctAnswer": [],
+      "explanation": "Verifying the project scope Includes reviewing deliverables to ensure that each is completed \nsatisfactorily. If this is successful, it should provide customer satisfaction  \n \nPMP Test Bank",
+      "domain": "Scope"
+    },
+    {
+      "id": 68,
+      "question": "A project manager already has a good understanding of the expectations of the project stakeholders.  What action should the project manager take next to effectively plan the project?",
+      "options": [
+        "Conduct a kick -off meeting with the team.",
+        "Determine the project budget and funding sources.",
+        "Assess required competencies against resource availability.",
+        "Discover needs and decomposes them into requirements."
+      ],
+      "correctAnswer": [],
+      "explanation": "We can ask the question with another way to be easy, what is the next process after developing the \nproject charter and Identify stakeholders?.... The answer is to collect requirements..... The project's \nsuccess is directly influenced by active stakeholder involvement in the discovery and decomposition of \nneeds into the project and product requirements and by the care taken in determining, documenting, \nand managing the requirements of the product, service, or result of the  project.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 69,
+      "question": "Two project team members have a different understanding of the intent of a work package. What  should the project manager do?",
+      "options": [
+        "Tell the team members to refer to the communication management plan.",
+        "Conduct a brainstorming session with the team.",
+        "Empower the team members to request clarification from the client.",
+        "Review the work breakdown (WBS) dictionary with the team members."
+      ],
+      "correctAnswer": [],
+      "explanation": "The WBS dictionary Is a document that provides detalled deliverables, activity, and scheduling \ninformation about each component in the WBS. The WBS dictionary is a document that supports the \nWBS.",
+      "domain": "Scope"
+    },
+    {
+      "id": 70,
+      "question": "You are using a methodology that calculates the amount of float on varlous paths in the network  diagram to determine the minimum project duration. What tool or technique are you using?",
+      "options": [
+        "Parametric estimating",
+        "Critical chain method",
+        "Critical path method",
+        "Three -point estimating PMP Test Bank"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "The critical path method is used to estimate the minimum project duration and determine the amount \nof schedule flexibility on the logical network paths within the schedule model. A critical path is normally \ncharacterized by zero total floats  on the critical path.",
+      "domain": "Schedule"
+    },
+    {
+      "id": 71,
+      "question": "A project manager uses the schedule from a similar project to estimate the cost of the project activities  for a new project. Which method was used to derive the estimates?",
+      "options": [
+        "Parametric estimating.",
+        "Analogous estimating.",
+        "Expert judgement.",
+        "Bottom -up estimating."
+      ],
+      "correctAnswer": [],
+      "explanation": "Keyword (uses the schedule from a similar project) Analogous estimates are usually done in the initial \nstages of the project when limited information is known. They use historical information and expert \njudgment. Analogous cost estimating is generally less costly and time -consuming compared to other \nmethods, but it is also less accurate.",
+      "domain": "Schedule"
+    },
+    {
+      "id": 72,
+      "question": "Which of the following processes are concerned with comparing the work results with the quality  requirements to ensure the result is acceptable?",
+      "options": [
+        "Manage Quality",
+        "Control Quality",
+        "Validate Scope",
+        "Control Scope"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Control Quality Is concerned with comparing the work results with the quality requirements to ensure \nthe result is acceptable.",
+      "domain": "Quality"
+    },
+    {
+      "id": 73,
+      "question": "As a project manager, which of the following processes is responsible for verifying that the project  deliverables are ready for inspection and acceptance by the customer?",
+      "options": [
+        "Manage Quality",
+        "Control Quality",
+        "Direct and Manage Project Work",
+        "Validate scope PMP Test Bank"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "A goal of the Control Quality process is to determine the correctness of deliverables. The results of \nperforming the Control Quality process are verified dellverables that become an input to the Validate \nScope process for formalized  acceptance.",
+      "domain": "Scope"
+    },
+    {
+      "id": 74,
+      "question": "The project vendor you selected to provide materials for your project has many problems with the  quality control department and he experienced a lot of conflict with them in the previous time. As a  project manager, what should you do next?",
+      "options": [
+        "Directing the Quality Department to reject all materials related to the vendor",
+        "Perform quality audits",
+        "Bring the vendor to meet the control quality department and follow the quality procedures",
+        "Raise the issue to sponsor"
+      ],
+      "correctAnswer": [],
+      "explanation": "A very Important question for PMP real exam. The project manager should be proactive and manage the \nconflict between the quality control department and the vendor. so, the project manager should bring \nthe vendor to meet the control quality department and f ollow the quality procedures.",
+      "domain": "Quality"
+    },
+    {
+      "id": 75,
+      "question": "To improve the quality of project deliverables, the project manager decides to involve the project team  in defining project standards, policies, and guidelines. The team thinks that this a waste of effort, and  would like to continue to execute the project as planned. What should the project manager do next?",
+      "options": [
+        "Organize a project team meeting to create a shared vision.",
+        "Produce the quality management plan, and distribute it to stakeholders.",
+        "Log an issue with the team and discuss it with the human resources department.",
+        "Meet with individual team members, and force them to comply."
+      ],
+      "correctAnswer": [
+        0,
+        1
+      ],
+      "explanation": "The project manager should Organize a project team meeting to create a shared vision and the \nimportance of the quality of the project deliverable and this is not a waste of effort and should defining \nproject standards, policies, and guidelines To improve t he quality of the project deliverables. The next \nstep Produce the quality management plan, and distribute it to stakeholders.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 76,
+      "question": "You are a project manager in an IT project. During the deployment of a new system, an unexpected  power outage occurs. What should the project manager do?",
+      "options": [
+        "Refer to the risk register and inform key stakeholders",
+        "Risk categorization",
+        "Perform a qualitative risk analysis",
+        "Risk probability and impact assessment PMP Test Bank"
+      ],
+      "correctAnswer": [
+        0,
+        1
+      ],
+      "explanation": "As an unexpected power outage occurs, the project manager should first Refer to the risk register and \nInform key stakeholders to handle this scenarlo. Risk categorization and Risk probability and Impact \nassessment are T&T In Perform a qualitative risk anal ysis process, therefore they can be excluded.",
+      "domain": "Risk"
+    },
+    {
+      "id": 77,
+      "question": "During the development phase of an IT implementation project, the client refuses to grant the project  team access to their database. Since this is essential for the configuration of the application, the project  deliverables could be impacted. What should t he project manager do next?",
+      "options": [
+        "Discuss it with the project team and update the project schedule.",
+        "Log it in the risk register.",
+        "Review the project statement of work (SOW)",
+        "Update the issue log and meet with the client to review."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Since the client refuses to grant the project team access to their database this is an Issue and the project \nmanager should FIRST Update the Issue log and meet with the client to review and solve it.",
+      "domain": "Resource"
+    },
+    {
+      "id": 78,
+      "question": "]   Which of the following Processes must the project manager perform to avold scope creep caused by  uncontrolled changes?",
+      "options": [
+        "Perform integrated change control process",
+        "Validate Scope Process",
+        "Control Quality Process",
+        "Perform Qualitative Risk Analysis Process"
+      ],
+      "correctAnswer": [],
+      "explanation": "The uncontrolled expansion to product or project scope without adjustments to time, cost, and \nresources is referred to as scope creep. Change is inevitable, so the project manager must perform all \nchanges through the Integrated Change  Control process to avold scope creep caused by uncontrolled \nchanges.",
+      "domain": "Scope"
+    },
+    {
+      "id": 79,
+      "question": "The decision to move from one phase to another is known as which of the following? (Choose two.)",
+      "options": [
+        "Phase gate",
+        "Continuance threshold",
+        "Go/No go",
+        "Phase endpoint|",
+        "Kill point|"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "The decision to move from one phase to another is known as Kill point and Phase gate.  \nPMP Test Bank",
+      "domain": "General"
+    },
+    {
+      "id": 80,
+      "question": "You are a project manager for an infrastructure project. Your project team members report to you that  the to -complete performance index (TCPI) is 0.9 based on the budget at completion (BAC). Which of the  following Is true regarding your project's current situation as reflected by this TCPI value?",
+      "options": [
+        "The project is ahead of schedule",
+        "The project is over budget",
+        "The project is behind schedule",
+        "The project is within budget"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "The to -complete performance index (TCPI) Is a measure of the cost performance that is required to be \nachieved with the remaining resources in order to meet a specified management goal, expressed as the \nratio of the cost to finish the outstanding work to th e remaining budget. A TCPI value equal to 1.0 means \nyou are right on budget, and as long as you maintain the present cost performance index (CPI), you \nshould not exceed the project budget. A TCPI value greater than 1.0 means you need to take a stricter \ncost management approach or you will exceed your budget at completion (BAC). A TCPI value less than \n1.0 Indicates you are within your budget and have done an excellent job of managing project costs.",
+      "domain": "Schedule"
+    },
+    {
+      "id": 81,
+      "question": "A product owner is invited to a sprint review meeting. At the end of the review, the product owner says  that the increment is ready to be delivered to the customer. What conclusion should the project  manager come to with regard to  the product owner's statement?",
+      "options": [
+        "The product owner trusts the team and is marking the product as complete.",
+        "The product owner does not have visibility into what the team has done in the product increment",
+        "The product owner has evaluated the product against the definition of done(DoD)",
+        "The product owner will release the product to customers without showing them a demo"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "The correct answer is: The product owner has evaluated the product against the definition of done(DoD)  \nDefinition of Done(DoD) A team's checklist of all the criteria required to be met so that a deliverable can \nbe considered ready for customer use.  \nVery Important Question for PMP Real exam!",
+      "domain": "Agile"
+    },
+    {
+      "id": 82,
+      "question": "A project manager is new to the project. During one of the project status update meetings, a key  stakeholder, the project manager's functional manager, is dissatisfied with the work in progress, and  points to the project manager. What   should the project manager do?",
+      "options": [
+        "Schedule a one -on-one meeting with the functional manager to prove the project is on time",
+        "Admit that the functional manager is right and promise to rectify the situation immediately",
+        "Show the functional manager that the progress is on time based on the schedule PMP Test Bank",
+        "Listen carefully and show understanding of the growing needs of the functional manager"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "As a new project manager, you should listen carefully and show understanding of the growing needs of \nthe functional manager.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 83,
+      "question": "]   Due to unforeseen circumstances, a contractor was unable to mobilize the project team, which was  necessary to conduct face -to-face meetings and discussions. Virtual meetings were subsequently put in  place, but the local project team and end -users now face a communication gap that is causing the  team's low performance. What should the project manager do?",
+      "options": [
+        "Reassess continually to remove blockers for the team",
+        "Terminate the contract and initiate a new one with a local contractor",
+        "Ask the contractor to solve this problem because this is a contractual obligation",
+        "Implement key performance indicators (KPIs) and convince the contractor to engage the team"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Reassess continually to remove blockers for the team",
+      "domain": "Resource"
+    },
+    {
+      "id": 84,
+      "question": "An agile team has completed 9 out of 10 stories for the sprint. During the retrospective, a few team  members pointed out that they finished all of their stories. However, one team member failed to finish a  story. What should the agile leader do?",
+      "options": [
+        "Emphasize to the team that each member is responsible for their story, but the team is collectively responsible for finishing the sprint",
+        "Suggest that the team assign stories at the beginning of the sprint based on each person's strengths to maximize performance",
+        "Ask the team to address this at the next sprint planning instead of at the retrospective",
+        "Work with the product owner to remove the story from the sprint"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Emphasize to the team that each member is responsible for their story, but the team is collectively \nresponsible for finishing the sprint",
+      "domain": "Agile"
+    },
+    {
+      "id": 85,
+      "question": "A project manager has been assigned to lead a major project in a government organization. There are no  policies and procedures for project management since there is no project management office(PMO)  .The managers involved are unaware of their responsibilit ies for the project. What should the project  manager do?",
+      "options": [
+        "Start planning the project and then request that a PMO be implemented in the organization",
+        "Provide project management training to the stakeholders and explain their responsibilities",
+        "Request that the implementation of a PMO be executed in parallel with the project",
+        "Provide project management training to only the internal team involved in the project PMP Test Bank"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Provide project management training to the stakeholders and explain their responsibilities",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 86,
+      "question": "]   A construction project for a nuclear powerplant will reduce the region's energy dependence on external  electricity supplies. The project manager has received support for the project from several leaders in the  region. However, some people from the governme nt  want to stop this project to focus on developing renewable energy sources. Which stakeholders should  the project manager include in the stakeholder engagement plan?",
+      "options": [
+        "Stakeholders who have been identified and who have needs and a potential impact on the project",
+        "Stakeholders who are supporting the project in order to obtain additional resources",
+        "Stakeholders who disagree with the project so as to proactively manage their expectations",
+        "Stakeholders who are selected by the project sponsor who has a potential impact on the project"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Stakeholders who have been Identified and who have needs and a potential impact on the project - \nVery Important Question for PMP Real Exam!",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 87,
+      "question": "A project manager is leading an agile team. The daily standups and iteration meetings are currently  facilitated by the product owner. A team member contacts the project manager and mentions that they  are looking to improve their facilitation skills. How should the project manager respond to this request?",
+      "options": [
+        "Ask the team member to review the lessons learned on facilitation from previous projects",
+        "Add new elements to the project backlog to account for the training needs of the team member",
+        "Suggest that the team member facilitate an upcoming iteration and review the outcomes in the iteration retrospective",
+        "Engage their functional manager to determine if there is alignment to their development plan before agreeing"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Suggest that the team member facilitate an upcoming iteration and review the outcomes in the Iteration \nretrospective",
+      "domain": "Agile"
+    },
+    {
+      "id": 88,
+      "question": "A project manager has been authorized to begin a project and realizes that an effective high -performing  team is needed to finish the project successfully. What should the project manager do next?",
+      "options": [
+        "Hold early kick -off meetings and regular weekly meetings",
+        "Select members for their skill or potential",
+        "Set performance standards and direction",
+        "Establish the project scope and set clear team objectives PMP Test Bank"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Establish the project scope and set clear team objectives",
+      "domain": "Scope"
+    },
+    {
+      "id": 89,
+      "question": "]   An organization is transitioning to agile. The project manager is discussing how to manage risks with the  development team in light of the transition for a particular project. The team estimates the risk level as  low. What should the project manager do?",
+      "options": [
+        "Create a risk register to identify, capture, review, and manage risks using a risk management process",
+        "Trust the development team's risk estimation and inform the project sponsor that the risks will be evaluate data later time.",
+        "Capture all the backlog entries assessed by the development team to have evidence that risk management has been completed",
+        "Create a risk register and include a single generic risk, set the level to low, and then close the risk at the end of the project"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Create a risk register to identify, capture, review, and manage risks using a risk management process",
+      "domain": "Risk"
+    },
+    {
+      "id": 90,
+      "question": "A project sponsor is concerned that the scope is not being met correctly and has questioned several  team members about this individually. When the project sponsor approached the project manager, the  project manager realized that the issue was that the proj ect sponsor understood the scope in a different  manner than the project team. What should the project manager do to address this issue?",
+      "options": [
+        "Ask the project team to compile a project scope document and obtain approval from the project sponsor",
+        "Setup a daily standup and request that the project sponsor attend to understand the project's tasks and deliverables",
+        "Request that the project team change their task daliverables to refloct the projoct sponsors requirements",
+        "Facilitate a stakeholder alignment session so that the team and project sponsor are in agreement with the deliverables PMP Test Bank"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Facilitate a stakeholder alignment session so that the team and project sponsor are in agreement with \nthe deliverables",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 91,
+      "question": "A project manager has been assigned to a hybrid project. The project manager needs to ensure all team  members are collaborating and are aware of the project's ongoing changes. What should the project  manager do?",
+      "options": [
+        "Distribute a project newsletter that includes any project changes and required project information",
+        "Send out daily emails with the project status and task lists to all team members",
+        "Encourage collaboration on a daily basis, facilitating different communication channels",
+        "Meet daily with the project team and include a monthly report on the risks and issuc"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Encourage collaboration on a daily basis, facilitating different communication channels",
+      "domain": "Resource"
+    },
+    {
+      "id": 92,
+      "question": "A CEO of a general contracting company urgently asks the project manager to signup two project team  members to participate in a specific training course. Halfway through the training, both team members  complain that the training is too difficult, above the ir experience level, and that the material does not  align with their tasks. What should the project manager have done to prevent this situation?",
+      "options": [
+        "Sent an immediate request to the human resources (HR) department to replace the current team members with higher skilled candidat",
+        "Planned a training to follow the specific course to bring the two team members to the required experience level",
+        "Communicated with the two team members that the purpose of the training is to provide material that might be useful to them in the future",
+        "Observed and assessed the competencies and skills of the team members and analyzed the training material beforehand"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Observed and assessed the competencies and skills of the team members and analyzed the training \nmaterial beforehand",
+      "domain": "Resource"
+    },
+    {
+      "id": 93,
+      "question": "A newly assigned project manager is reviewing the project management plan and realizes that the  project is running behind schedule. What should the new project manager do to address this situation?",
+      "options": [
+        "Modify the project management plan and get approval from relevant stakeholders.",
+        "ssue a change order to the change control board(CB) and re -baseline the schedule",
+        "Negotiate with the project sponsor immediately and establish a new project charter",
+        "Add more resources to recover the schedule without making changes to the baseline"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "PMP Test Bank  \n Issue a change order to the change control board(CCB) and re -baseline the schedule",
+      "domain": "Schedule"
+    },
+    {
+      "id": 95,
+      "question": "A project has recently Kicked off. The project manager observes that there are different expectations  among the project team members. These growing misunderstandings are affecting team productivity.   Which document should the project manager use as a guide to resolve the Issue?",
+      "options": [
+        "Stakeholder register",
+        "Team charter",
+        "Project organization charts",
+        "Project charter"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Team charter: A document that enables the team to establish Its values, agreements, and practices as it \nperforms Its work together.  \nA good team charter includes:  \n- The team's shared values.  \n- Guidelines for team communications and the use of tools.  \n- How the team makes decisions.  \n- How the team resolves conflicts when disagreements arise.  \n- How and when the team meets.  \nOther team agreements (such as shared hours, Improvement activities).",
+      "domain": "Resource"
+    },
+    {
+      "id": 96,
+      "question": "]   A new regulation has been approved that will impact the deliverables in the fourth phase of the project  The delivery is following an iterative approach and is currently completing the second phase.   What should the project manager do next?",
+      "options": [
+        "Consult with the project sponsor to discuss a cost increase",
+        "Meet with subject matter experts (SMEs) to assess the impact to objectives",
+        "Acquire approval for an exception to the implementation of the new regulation.",
+        "Get approval for the additional budget from the steering committee"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Since Its a new regulation, the project manager should Meet with subject matter experts (SMEs) to \nassess the impact to objectives.  \n  \nPMP Test Bank",
+      "domain": "General"
+    },
+    {
+      "id": 97,
+      "question": "A project manager has recently joined a small company. The company's chief operating officer (COO)  asked the team to skip some steps in the process in order to work more quickly. The project manager  wants to ensure that these steps are not skipped in the f uture.   What should the project manager do?",
+      "options": [
+        "Schedule a review of the process steps with the team and the COO.",
+        "Notify all team members that all steps in the process must be completed.",
+        "Escalate the issue to the other executive leadership members.",
+        "Redesign the process so the team can move more quickly."
+      ],
+      "correctAnswer": [],
+      "explanation": "Since the project manager Is new, SO he should first review the process steps with the team and the \ncoo.",
+      "domain": "Resource"
+    },
+    {
+      "id": 98,
+      "question": "An organization is adopting an agile mindset. On the first agile project, the project manager faced an  Issue because the team was unable to make decisions on time.   What should the project manager do to address the problem?",
+      "options": [
+        "Define clear guidelines on how decisions should be made under the new organizational policy and reinforce them with the team on every occasion.",
+        "Assess the situation to understand how the organization's culture impacts the decisionmaking process, and coach the team toward a new model.",
+        "Invite senior leadership to a team -building workshop and restate the importance of accountability and leadership under the new company direction.",
+        "Adopt an autocratic leadership style and dictate all decisions in order to speed up the team's velocity."
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Assess the situation to understand how the organization's culture Impacts the decision -making process, \nand coach the team toward a new model.",
+      "domain": "Agile"
+    },
+    {
+      "id": 99,
+      "question": "]   The customer wants to show their stakeholders a tangible outcome faster. This requires advancing a  milestone.   Which two things should the project manager do? (Choose two)",
+      "options": [
+        "Inform the customer that moving the milestone has a very high impact on project cost.",
+        "Discuss which requirements can be delivered faster with the project team.",
+        "Escalate the Issue to sentor management so thev can impose a solution on the customer.",
+        "Convince the customer to keep the requirements as is and not move the milestone.",
+        "Review the customer's priorities regarding the desired requirements for the milestones."
+      ],
+      "correctAnswer": [
+        1,
+        4
+      ],
+      "explanation": "PMP Test Bank  \n 1-. Review the customer's priorities regarding the desired requirements for the milestones.  \n2-. Discuss which requirements can be delivered faster with the project team.  \nQuestion (100 ]  \nA multinational company is launching a company -wide digital transformation project that covers all of \nIts regions and business lines. The project Is expected to go through five phases and finish In 2 years. The \nproject manager schedules a kick -off meeting.  What should the project manager do next?  \na) Document the kick -off meeting and close out the planning phase after the meeting is held.  \nb) Ensure there is enough budget to mandate all team members to fly to corporate headquarters \nfor the kick -off meeting  \nc) Limit to one kick -off meeting in the project's first phase in order to control the budge  \nd) Consider using digital or virtual tools to conduct the kick -off meeting to minimize geographic \nboundaries",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 101,
+      "question": "A project manager is working on a project to build a manufacturing complex. The project will run in  three different phases: engineering, procurement, and construction. The procurement phase is in the  initiation stage. The project sponsor wants to pursue th e project phases as they have been planned, but  also wants to accommodate and adjust to new data, input from the customer, and changes during the  various phases as the project progresses. How should the project manager approach this project?",
+      "options": [
+        "Evaluate and decide on a phased project management approach",
+        "Apply a predictive project management approach",
+        "Implement an adaptive project management approach",
+        "Use a hybrid model to combine predictive and adaptive lifecycles"
+      ],
+      "correctAnswer": [],
+      "explanation": "Since The Project sponsor wants to accommodate and adjust to new data, input from the customer, and \nchanges during the various phases as the project progresses. So the project manager should Use a \nhybrid model to combine predictive and adaptive lifecycles.",
+      "domain": "Procurement"
+    },
+    {
+      "id": 102,
+      "question": "An organization is transitioning to an agile approach. At the projects first. sprint review, the product  owner did not accept the result of the sprint and has some concerns. What should the project manager  do?",
+      "options": [
+        "Ask the product owner to accept the outcome since the team delivered what was agreed in the sprint planning",
+        "Ask the project team to address the product owner's issues since the product owner is responsible for the scope in agile",
+        "Create a record in the issue register and escalate the issue to the project steering committee PMP Test Bank",
+        "Organize a sprint retrospective and discuss the issues and how they can be avoided in the next sprint"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "The correct answer Is: Organize a sprint retrospective and discuss the issues and how they can be \navoided in the next sprint.  \nDuring the Sprint Retrospective, the team discusses: What went well in the Sprint. What could be \nimproved? What will we commit to Improve In the next Sprint  \nommit to Improve in the next Sprint.",
+      "domain": "Agile"
+    },
+    {
+      "id": 103,
+      "question": "]   A junior project manager was recently hired to lead a complex project scheduled to kick off in 2 weeks.  The junior project manager was introduced to another project manager for mentoring. Which two  benefits will the junior project manager realize by   being assigned to a mentor? (Choose tio)",
+      "options": [
+        "The junior project manager reports administratively to their mentor so that human resource(HR) questions can be answered quickly.",
+        "The junior project manager can discuss certain problems with their mentor without fear of retribution",
+        "The mentor can provide past project documentation with early warning indicators that potential problems could occur",
+        "The mentor will be immediately available to takeover the project if there are problems or project delays",
+        "The mentor will be involved in the decision -making processes implemented by the junior project manager"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "1- The junior project manager can discuss certain problems with their mentor without fear of retribution  \n2- The mentor can provide past project documentation with early warning indicators that potential \nproblems could occur",
+      "domain": "Schedule"
+    },
+    {
+      "id": 104,
+      "question": "]   After a project status meeting, the project manager realizes that the project is under budget, quality  checks are positive, and the schedule variance is negative. How should the project manager qualify the  project status?",
+      "options": [
+        "Stopped",
+        "Ahead of schedule",
+        "Behind schedule",
+        "On schedule"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "The schedule variance is negative, so the project is Behind schedule  \nPMP Test Bank",
+      "domain": "Schedule"
+    },
+    {
+      "id": 105,
+      "question": "An agile team is facing a challenge with the quality of Its deliverables. Every time a feature is promoted  to production, many defects arise, preventing the customers from properly using the solution. What  should the project manager do to avold this situat ion in the future?",
+      "options": [
+        "Hire a quality assurance specialist and integrate a second phase of testing into the current project life cycle",
+        "Create a team incentive program with prizes, allowing the team members to work overtime to find defects",
+        "Reduce the release cycle and invest more time on the current features instead of releasing new ones",
+        "Use the next retrospective to understand the root cause of the quality issues and have the team come up with an action plan."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Use the next retrospective to understand the root cause of the quality issues and have the team come \nup with an action plan.",
+      "domain": "Agile"
+    },
+    {
+      "id": 106,
+      "question": "]   A project manager is managing a technical project that requires intensive documentation as part of the  key deliverables. In a project review meeting, a key stakeholder reports that the latest documentation  provided by the project manager includes a referen ce to unrelated products. What should the project  manager do?",
+      "options": [
+        "Develop a standard for document quality control",
+        "Log the issue in the risk register and the issue log",
+        "Ask the project management office(PMO) to support and review all deliverables",
+        "Assign a technical writer to the project"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "The correct answer Is: Develop a standard for document quality control",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 107,
+      "question": "]   A project manager has just taken over a project that is in the requirements gathering phase. A  stakeholder indicates that they have not received any progress updates even though reports have been  sent on a weekly   basis. What should the project manager do to ensure all stakeholders are receiving proper information  about the project?",
+      "options": [
+        "Hold a steering committee meet ng with all stakeholders to provide a comprehensive update on the project progress",
+        "Assess all of the project stakeholders and document their preferred communication method and frequency.",
+        "Create daily progress reports and send them to all stakeholders",
+        "Include stakeholders in the weekly status meetings with the team PMP Test Bank"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "The project manager to ensure all stakeholders are receiving proper information about the project, he \nshould Assess all of the project stakeholders and document their preferred communication method and \nfrequency:",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 108,
+      "question": "]   A project team began working on a complex project that Involves new technology as a product. The  team is new to the technology and the proposed approach. Additionally, the customer Is   apprehensive about how the product will be received in the market. What should the project manager  do to help the team and the customer?",
+      "options": [
+        "Work closely with the marketing team on market research and product segments.",
+        "Manage the risks associated with the proposed approach.",
+        "Coordinate with the business unit to get detailed requirements.",
+        "Assist the team with identifying the minimum viable product(MVP) to validate assumptions."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "It's a new technology, so the project manager should Assist the team with identifying the minimum \nviable product(N/VP) to validate assumptions.  \nQuestion (109]  \nA project manager is leading a project that will be delivered using a Scrum framework. The organization \nhas an innovative project management office (PMO) that fully supports agile and also has a very friendly \nprocurement team. A new vendor needs to be enga ged to provide more developers for a new reporting \nplatform. What should the project manager do?  \na) Use a formal approach using procurement policies, procedures, forms, and work instructions  \nb) Use an agile approach and engage a vendor that delivered well in a previous organizatio  \nc) Consult the product owner and engage a vendor that is recommended by them  \nd) Consult the development team and engage a vendor that is recommended by them",
+      "domain": "Agile"
+    },
+    {
+      "id": 110,
+      "question": "A project manager Is implementing an enterprise -wide software project. The project has a great  business Impact and is fully supported by senior management. However, the project manager Is facing  difficulties getting the support of several key departments. What should the project manager do:",
+      "options": [
+        "Understand the user concerns and revisit the stakeholder engagement plan",
+        "Convince senior management to introduce rewards to resisting departments",
+        "Ask senior management to communicate with these departments",
+        "Hire a project management consultant to help resolve the issue"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "The Project manager should Understand the user concerns and revisit the stakeholder engagement plan \nto get the support of several key departments",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 111,
+      "question": "In an organization with a good work -life balance, one team was continuously overloaded, thereby  delivering the product late with poor quality. What should the project manager do?",
+      "options": [
+        "Request the team to focus on doing better planning",
+        "Request management for a high -performing team",
+        "Request the replacement of certain team members",
+        "Request the team to work more for on -time delivery"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Request the team to focus on doing better planning",
+      "domain": "Quality"
+    },
+    {
+      "id": 112,
+      "question": "]   A project manager brings in a new team member from an agile environment to work in a predictive  environment. The project manager expects to leverage the new team member's agile experience with  the existing team members   What should the project manager do to integrate the new team member effectively?",
+      "options": [
+        "Meet with all team members and explain the new employee's position.",
+        "Train the new team member in the predictive proiect management approach",
+        "Acknowledge that hiring this new employee is a risk to the existing team",
+        "Set expectations with the new team member and explain what is needed"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Set expectations with the new team member and explain what is needed  \n  \nPMP Test Bank",
+      "domain": "Agile"
+    },
+    {
+      "id": 113,
+      "question": "In a project using a hybrid approach, the performance of the team was consistently excellent during the  predictive stages. When the iterations began, however, the team members started to show signs of low  commitment, conflicts, and confusion, resulting in low  morale. What should the project manager do to handle this situation?",
+      "options": [
+        "Give team members more authority to make decisions.",
+        "Perform team -building activities and enhance collaboration",
+        "Coach the team members on agile processes and knowledge",
+        "Identify the team members who are impacting low morale."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Keyword (When the iterations began, the team members started to show signs of low commitment)  \nso the project manager should Coach the team members on agile processes and knowledge to fill this \ngap.",
+      "domain": "Agile"
+    },
+    {
+      "id": 114,
+      "question": "]   A project leader is assigned to a new project and is asked to assemble an effective five member agile  team. If the project leader has no restrictions, which team should they choose?",
+      "options": [
+        "A team whose members have more general aptitudes and can collaborate on different tasks",
+        "A team whose members have different skill sets and are spread out geographically",
+        "A team whose members have more general aptitudes but like to work individually A team whose members work independently and are the best subject matter experts (SMES)"
+      ],
+      "correctAnswer": [
+        0,
+        2
+      ],
+      "explanation": "A team whose members have more general aptitudes and can collaborate on different tasks.  \nCross -functional teams are an essential component of agile development. They Include people with a \nvariety of complementary skillsets working together to complete projects in sprints or Iterations.  \n\"Cross -functional teams have all competencies needed to accomplish the work without depending on \nothers not part of the team.  \n\" The \"T -shaped\" metaphor comes from the idea that an individual can possess deep skills in a few areas \nas well as a broader range of shallower skills.  \n  \nPMP Test Bank",
+      "domain": "Agile"
+    },
+    {
+      "id": 115,
+      "question": "A subcontractor informs the project manager that they are unable to supply a key component to the  project. What should the project manager do?",
+      "options": [
+        "Discuss the issue with the project sponsor and request extra time and budget to obtain the component from a different supplier.",
+        "Submit a change request to the change control board (CCB) for changes to the performance measurement baseline to obtain the component from a different supplier.",
+        "Raise a new risk in the risk register, perform a risk assessment, and convene SMEs and relevant stakeholders to plan a risk response",
+        "Raise a new issue in the issue log and identify alternatives to address the problem."
+      ],
+      "correctAnswer": [],
+      "explanation": "Keyword (A subcontractor informs The PM ) so it's an issue, not a risk. so the project manager should  \nRalse a new Issue in the Issue log and identify alternatives to address the problem.",
+      "domain": "Risk"
+    },
+    {
+      "id": 116,
+      "question": "A project manager is in the middle of an agile project comprised of 100 user stories broken down into  five iterations. Each user story is worth USSSO. The actual expenditure is US$2,000 and 50 user stories  have been delivered. How is the project performing?",
+      "options": [
+        "The project is on budget and on schedule.",
+        "The project is over budget and behind schedule",
+        "The project is under budget and on schedule.",
+        "The project is under budget and behind schedule."
+      ],
+      "correctAnswer": [],
+      "explanation": "100 user stories broken down into five iterations ( SO each iteration have 20 user stories) |  \nAC= 2000  \nEV= 50*50=2500  \nCPI=2500/2000 = 1.25 SO The project Is under budget  \nThe project in the middies of the project, so Pv=50 user stories  \nPV = 50 • 50= 2500  \nSP|= 2500/2500= 1...SO the prolect on Schedule  \n  \nPMP Test Bank",
+      "domain": "Agile"
+    },
+    {
+      "id": 117,
+      "question": "After a project team has been working on a project for several months the project is cancelled. The  project sponsor is putting pressure on the project manager to perform closeout duties as fast as possible  so that the project team can move on to   other work The project sponsor has instructed the team not to waste time archiving the project artifacts  for the cancelled project How should the project manager handle this situation?",
+      "options": [
+        "Document the project sponsor's instructions as the archived project artifacts.",
+        "Consult with the project management office (PMO) for guidance on project artifacts.",
+        "Comply with the project sponsor's request to not archive the project artifacts.",
+        "Archive the project artifacts on the project manager's local computer for future reference."
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Consult with the project management office (PMO) for guidance on project artifacts.",
+      "domain": "Resource"
+    },
+    {
+      "id": 118,
+      "question": "Two functional managers disagree on key features of one deliverable during the planning of a project.  The project manager discovers that each manager included requirements that contradict each other.  The functional managers do not want to meet   with each other to find a solution This situation has been escalated to the sponsor who requests a  meeting with them. What strategy should the project manager use to resolve this conflict in the  meeting?",
+      "options": [
+        "Explain to the managers that only one of the two requirements can be implemented, and submit a change request.",
+        "Explain to the managers that the contradicting requirements are being considered for implementation in the project",
+        "Ensure that both managers understand the requirements and search for a solution that best satisfies this deliverable",
+        "Request that the managers explain why each requirement must be implemented and decide by considering the cost and benefits"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "(Win -Win situation Is the best way ) Ensure that both managers understand the requirements and \nsearch for a solution that best satisfies this deliverable",
+      "domain": "Cost"
+    },
+    {
+      "id": 119,
+      "question": "A product owner presented the backlog to the team, and the team raised concerns over implementing  some of the features due to various impediments. What should the project manager suggest that the  product owner do next?",
+      "options": [
+        "Ensure that the impediments are captured and prioritized based upon the highest valued features",
+        "Begin to remove the impediments, starting with the easiest ones first, to foster team accomplishment PMP Test Bank",
+        "Capture the impediments and inform management that their assistance is needed in resolving the impediments",
+        "Estimate the financial impact of the impediments and request additional funding"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Ensure that the impediments are captured and prioritized based upon the highest valued features",
+      "domain": "Agile"
+    },
+    {
+      "id": 120,
+      "question": "In the middle of a project, a business unit manager who regularly interacts with the project manager's  team is promoted to a higher management position. The replacement manager is from the same unit  and is somewhat familiar with the project.   After getting more information about the new manager, what is the project manager's next step?",
+      "options": [
+        "Send the new manager a copy of the project charter to ensure the project objectives are understood.",
+        "Schedule a meeting with the new manager to discuss the business analysis team's plans.",
+        "Update the stakeholder register and the stakeholder engagement plan to include the new manager.",
+        "Contact the previous business unit manager to learn more about the new manager."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Update the stakeholder register and the stakeholder engagement plan to include the new manager.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 121,
+      "question": "A project manager is leading a software development project. Recently, team members have  complained that during the last few daily standup meetings, a key stakeholder frequently interrupts,  requests explanations, and proposes unplanned   changes. This issue is frustrating the project team and slowing down work. What should the project  manager do?",
+      "options": [
+        "Address the issue with the stakeholder and explain the situation.",
+        "Instruct the team to work as planned and Ignore the stakeholder's requests.",
+        "Add more team members to make up for any project delays.",
+        "Escalate the situation to upper management."
+      ],
+      "correctAnswer": [
+        0,
+        1
+      ],
+      "explanation": "The project manager, as a servant leader, should remove the impediments and protect the team. so he \nshould Address the Issue with the stakeholder and explain the situation.  \nOption (Instruct the team to work as planned and Ignore the stakeholder's requests. ) Is not correct. \nIgnoring this stakeholder is not a solution to this Issue because it will recur.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 122,
+      "question": "]   In a global project, the project manager has to plan and manage communication between the team  members and stakeholders in order to ensure the project will remain on track and achieve its goals.   PMP Test Bank    What should the project manager do?",
+      "options": [
+        "Schedule communication training for management -level stakeholders.",
+        "Understand how political aspects can affect the project.",
+        "Consider cultural differences among stakeholders.",
+        "Conduct an integration meeting among all stakeholders."
+      ],
+      "correctAnswer": [],
+      "explanation": "Consider cultural differences among stakeholders to ensure the project will remain on track and achleve \nIts goals.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 123,
+      "question": "During the course of a project, the team develops negative group behaviors and becomes unmotivated  and unproductive. What should the project manager do to improve the project team's performance?",
+      "options": [
+        "Escalate poor performance to functional managers",
+        "Update the stakeholder engagement plan",
+        "Define and analyze performance metrics",
+        "Conduct a root cause analysis session"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "The project manager should conduct a root cause analysis session to define the root cause and take \ncorrective action to improve the project team's performance.",
+      "domain": "Resource"
+    },
+    {
+      "id": 124,
+      "question": "A project manager who works for a company involved in several industries is asked to lead a software  development project for a government agency. The company attempted to execute similar projects for  other industries before but was   unsuccessful.   What should the project manager do to ensure project success?",
+      "options": [
+        "Develop a contingency plan to prepare for possible risks.",
+        "Review the lessons learned registers from the previous projects.",
+        "Continue executing the project using expert judgment.",
+        "Document this information in the risk management plan PMP Test Bank"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "The project manager should review the lessons learned registers from the previous projects To  find out \nwhy previous similar projects were unsuccessful.",
+      "domain": "General"
+    },
+    {
+      "id": 125,
+      "question": "A project is in the knowledge transfer phase, and a few subject matter experts (SMEs) went to the client  site for knowledge transfer The SMEs captured various process deviations without sharing with the  project team. How can the project manager   ensure knowledge transfer across the team?",
+      "options": [
+        "Ask the project management office (PMO) to provide team members with real -time visibility for deviations and facilitate team members to resolve issues",
+        "Ask the SMEs to share the knowledge transfer documents with all other members by placing the documents in the project management information system (PMIS)",
+        "Ask the project team to run a deviation log review meeting with the client, highlighting that the project may not be able to go live as scheduled",
+        "Ask the project team to facilitate a lessons learned session during the project closure phase to incorporate this issue"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Ask the SMEs to share the knowledge transfer documents with all other members by placing the \ndocuments in the project management information system (PMIS)",
+      "domain": "Resource"
+    },
+    {
+      "id": 126,
+      "question": "]   A project manager is leading a project that is in an advanced stage. All high -level risks identified in the  risk management plan have been resolved or are no longer a risk for the project. Only low -level risks  remain What should the project manager do   now?",
+      "options": [
+        "Reclassify low -level risks as high -level risks",
+        "Notify stakeholders that all high -level risks have been resolved",
+        "Reevaluate identified risks and update the risk register",
+        "Reduce the priority of project risks as all remaining risks are low -level|"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "The project manager should Reevaluate Identified risks and update the risk register",
+      "domain": "Risk"
+    },
+    {
+      "id": 130,
+      "question": "A project is on its second iteration out of six. The team realizes that a key deliverable will depend on the  acquisition of a new device. What should the project manager do?",
+      "options": [
+        "Invite the stakeholders to discuss the prioritization of a new deliverable.",
+        "Detail the reason for the deliverable delay in the status report",
+        "Register a risk and escalate it to the project sponsor.",
+        "Include the responsibility for acquisition with the core team PMP Test Bank"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Invite the stakeholders to discuss the prioritization of a new deliverable.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 131,
+      "question": "A project is on its second iteration out of six. The team realizes that a key deliverable will depend on the  acquisition of a new device. What should the project manager do?",
+      "options": [
+        "Register a risk and escalate it to the project sponsor",
+        "Include the responsibility for acquisition with the core team",
+        "Detail the reason for the deliverable delay in the status report",
+        "Invite the stakeholders to discuss the prioritization of a new deliverable"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Invite the stakeholders to discuss the prioritization of a new deliverable",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 132,
+      "question": "]   A project manager decided to use a highly adaptive approach to manage a large -scale project. In this  project, there are many iterative tasks that utilize highly specialized experts. The project manager would  like to create practical plans with high levels of  buy-in from   the team members. What should the project manager do next?",
+      "options": [
+        "Assign critical tasks to the most experienced team members",
+        "Review lessons learned from similar projects with the team",
+        "Review the budget with the team for the needed resources",
+        "Explain the higher -level objectives to be assigned to the team"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Review lessons learned from similar projects with the team",
+      "domain": "Resource"
+    },
+    {
+      "id": 133,
+      "question": "An agile project for a database migration impacts nearly all business units of the corporation. Every  effort has been made to complete the migration before the end -of-support date for the database  platform. A new impediment now implies the need to continue  the use of the old platform for another  year at a higher support price. What should the product owner do about this situation?",
+      "options": [
+        "Reprioritize the backlog based on value and cost of delay divided by duration",
+        "Switch to a predictive approach to prevent any further delays to completion",
+        "Reprioritize the backlog based on story size and competence availability.",
+        "Remove low -value items from the backlog to compensate for the higher cost."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Remove low -value items from the backloa to compensate for the hiaher cost.  \n  \nPMP Test Bank",
+      "domain": "Agile"
+    },
+    {
+      "id": 134,
+      "question": "]   A key stakeholder who is highly involved in the project claims that the reports sent by the project team  are inadequate. What should the project manager do first?",
+      "options": [
+        "Explain to the stakeholder that these are the approved templates for the reports",
+        "Ask the project team to review and modify all of these reports.",
+        "Ask the sponsor to meet with the stakeholder to diffuse the situation with the reports",
+        "Ensure that the reports comply with the communications management plan"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Ensure that the reports comply with the communications management plan",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 135,
+      "question": "A project manager is working on a software development project for an oil and gas client using an agile  approach. The project manager is having difficulty preparing the schedule because the project has  various unknowns. Which scheduling method should the   project manager use to develop the schedule?",
+      "options": [
+        "Iterative scheduling",
+        "Parametric scheduling",
+        "Analogous scheduling",
+        "Three -point scheduling"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "The correct answer is: Iterative scheduling  \nUsed in the agile approach for product development. The benefit of this approach is that it welcomes \nchanges throughout the development life cycle.  \n- Three -point scheduling, Parametric scheduling, and Analogous scheduling are used only for traditional \nprojects not agile...",
+      "domain": "Agile"
+    },
+    {
+      "id": 136,
+      "question": "A member of a testing team in an agile project works well with the project team. However, in the  previous two iterations, this team member's performance was poor, and the team had difficulty meeting  the iteration goals. How should the project manager handi e this situation?",
+      "options": [
+        "Discuss the issue with the team member's functional manager.",
+        "Inform the human resource (HR) department about the issue.",
+        "Allow the project team to discuss the problem with this team member.",
+        "Speak to the team member regarding the need to improve performance."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Allow the project team to discuss the problem with this team member.  \n \nPMP Test Bank  \n   \nPMP Test Bank",
+      "domain": "Agile"
+    },
+    {
+      "id": 137,
+      "question": "An agile project has a broad set of product features intended for different user profiles and usages. It is  difficult to define common acceptance criteria that can apply to all the features. How can the project  manager ensure that the appropriate acceptanc e criteria are applied to the features?",
+      "options": [
+        "Use the broadest set of acceptance criteria to ensure that all features have a common quality baseline and associated functional test cases.",
+        "Integrate the specific tests into the definition of ready (DoR) for each feature and the acceptance criteria into the feature's definition of done (DoD).",
+        "Integrate the acceptance criteria review into the definition of ready (DoR) for each feature and associated tests into the feature's definition of done (DoD).",
+        "Define the acceptance criteria and specific functional test cases only after analyzing the user feedback from testing the early feature release."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Integrate the acceptance criteria review into the definition of ready (DoR) for each feature and \nassociated tests into the feature's definition of done (DoD).  \nQuestion (138]  \nA project team is prioritizing the creation of project artifacts and enforcing it rigidly, while they face \nissues with delays in deliverables. How should the project manager respond?  \na) Implement stricter controls so that project artifact creation is given the utmost importance.  \nb) Facilitate the implementation of an automated tool for the team to manage project artifacts.  \nc) Advise the team that solely focusing on artifacts will not produce successful project deliverables.  \nd) Recognize the team's efforts for documenting artifacts and motivate them with an incentive \nmechanism.",
+      "domain": "Agile"
+    },
+    {
+      "id": 139,
+      "question": "A project manager is well -informed on the industry standards of the organization and believes that they  are not reflected in the project deliverables. What should the project manager review next?",
+      "options": [
+        "Quality process",
+        "Quality management plan",
+        "Project charter",
+        "Organizational process assets (OPAs)"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Organizational process assets (OPAs)  \n  \nPMP Test Bank",
+      "domain": "General"
+    },
+    {
+      "id": 140,
+      "question": "]   During the initiation of a new product improvement project, a project manager finds historical data  showing that a similar project resulted in customers complaining of an even worse user experience  compared to the previous product version. How can the proj ect  manager prevent this outcome in the new project?",
+      "options": [
+        "Hire a consultant to perform a benefits analysis as input to the project charter.",
+        "Hire a team of external users to perform acceptance testing on the product.",
+        "Define a user focus group as external stakeholders with a high influence on outcomes.",
+        "Define a high -level risk and plan mitigation after completing the work breakdown structure (WBS)."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Define a user focus group as external stakeholders with a high influence on outcomes.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 141,
+      "question": "]   A construction company is executing a building contract that includes firm milestones for replacing  certain components of the building. During execution, the client complains that the new components do  not meet the requirements. What should the project   manager have done to prevent this from happening?",
+      "options": [
+        "Defined acceptance criteria in a quality checklist agreed upon before starting the build phase",
+        "Continuously communicated the changes in the work plan and the agreement to the client",
+        "Provided compensation for issues due to the variance in the agreed -upon requirements",
+        "Approved a detailed change management process before starting the build phase"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Defined acceptance criteria in a quality checklist agreed upon before starting the build phase",
+      "domain": "Schedule"
+    },
+    {
+      "id": 142,
+      "question": "A project manager schedules virtual daily standup meetings for a project, but half of the team members  regularly join late or miss the meeting altogether. What should the project manager do?",
+      "options": [
+        "Discuss ground rules with the team that will include daily meetings.",
+        "Use one -to-one virtual meetings because they are more efficient.",
+        "Ask senior management for coaching regarding this situation.",
+        "Agree on a new time and reschedule the daily standups. PMP Test Bank"
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Discuss ground rules with the team that will include dally meetings.",
+      "domain": "Schedule"
+    },
+    {
+      "id": 143,
+      "question": "]   A project charter has been approved and the project manager has been assigned to the project. The  project manager is currently working with the project team to subdivide the project work packages.  What is the project manager doing?",
+      "options": [
+        "Resource leveling",
+        "Decomposition",
+        "Network diagram",
+        "Work breakdown structure (WBS) |"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Decomposition Is a technique used for dividing and subdividing the project scope and project \ndeliverables into smaller, more manageable part  \nKeyword ( Subdivide)",
+      "domain": "Scope"
+    },
+    {
+      "id": 144,
+      "question": "A company's key product is evolving and requires the use of new technology. No one on the team is  famillar with this technology; however, experienced developers on the team volunteered to study the  concepts and application and believe they will be able to take full responsibility for the new technology.  What should the project manager do?",
+      "options": [
+        "Support the developers with their intention to learn the new technology.",
+        "Outsource the technology work to a third party so as not to delay work.",
+        "Hire externally since the internal developers already have assigned work.",
+        "Descope this requirement as the developers have more important tasks."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Support the developers with their intention to learn the new technology.",
+      "domain": "Resource"
+    },
+    {
+      "id": 145,
+      "question": "A project manager is preparing to start a new project in which the team members are distributed  geographically across different countries. The project manager is using the communications  management plan to engage the team members and find a communication   method that suits everyone. How should the project manager continually evaluate the effectiveness of  the virtual team's engagement?",
+      "options": [
+        "Establish periodic face -to-face meetings and address the communication topic.",
+        "Conduct individual meetings to create a trusting environment with team members.",
+        "Collect feedback from the team to discuss alternatives to enhance the communication.",
+        "Hold meetings in accordance with the team members' preferences and availability. PMP Test Bank"
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Collect feedback from the team to discuss alternatives to enhance the communication.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 146,
+      "question": "]   A company is initiating a project to enhance one of its existing products. All of its products are  developed internally. What should the project manager do?",
+      "options": [
+        "Create a lessons -learned document for the initiation phase.",
+        "Ensure the stakeholder engagement plan is accurate and properly documented.",
+        "Identify the risk of implementing the new solution and evaluate the impact on the project.",
+        "Review the lessons learned from the previous project."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Review the lessons learned from the previous project.",
+      "domain": "General"
+    },
+    {
+      "id": 147,
+      "question": "]   A project manager is tasked with developing a coaching model to support and recognize team members'  growth. What should the project manager consider when defining their coaching strategy?",
+      "options": [
+        "Established patterns of communication.",
+        "Project team's shared objectives",
+        "Individual and personal objectives",
+        "Organization's strategic goals"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Project team's shared objectives",
+      "domain": "Resource"
+    },
+    {
+      "id": 148,
+      "question": "]   All project team members refer to the project manager for various decisions. This causes delays for  some tasks, as the project manager is usually preoccupied in meetings throughout the day. What should  the project manager do to prevent these delays?",
+      "options": [
+        "Delegate the decision -making authority of some tasks to the team.",
+        "Review the Pareto diagram to identify the source of delays.",
+        "Meet with the team in 2 weeks to respond to al of the open tasks.",
+        "Consolidate the decision -making authority to remain with the project manager."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Delegate the decision -making authority of some tasks to the team.",
+      "domain": "Resource"
+    },
+    {
+      "id": 149,
+      "question": "]   A project manager just completed a successful deployment and is preparing to transition the project to  an operational state before starting closeout actions. What should the project manager do to ensure  that the project is ready to move to an operational s tate?   PMP Test Bank",
+      "options": [
+        "Meet with the project team to review the work breakdown structure (WBS) and confirm deliverables have been delivered.",
+        "Develop a plan to repay the technical debt incurred during the project and ensure that the project sponsor agrees with the plan.",
+        "Refer to the project's work in progress (WIP) reports to ensure that there is no additional work in the backlog.",
+        "Review the project approval requirements in the project charter and confirm who will be approving the project."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Review the project approval requirements in the project charter and confirm who will be approving the \nproject.",
+      "domain": "Integration"
+    },
+    {
+      "id": 150,
+      "question": "An organization embarking on significant transformation initiated a project to improve and document  business processes. One of the objectives of the project is to implement agile project delivery. What is  the main reason for adopting agile?",
+      "options": [
+        "Projects will deliver early and use value based on priority.",
+        "Projects will be delivered with very low risk to the organization.",
+        "Projects will be delivered with significant cost savings.",
+        "Projects will be completed faster, saving time and money."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Projects will deliver early and use value based on priority.",
+      "domain": "Agile"
+    },
+    {
+      "id": 151,
+      "question": "A project manager is leading a hybrid project that is building an app for a travel industry startup. Due to  unforeseen events, the features and the overall solution will not be useable by many customers due to  new travel restrictions. What should the proje ct manager   do first?",
+      "options": [
+        "Pause the project if a business value cannot be reached and collect lessons learned.",
+        "Release the team and help them achieve their potential on a new project.",
+        "Ask the organization's management for advice regarding the project's direction.",
+        "Assess the environmental changes and recommend a pivot for the project."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Ask the organization's management for advice regarding the project's direction.",
+      "domain": "General"
+    },
+    {
+      "id": 152,
+      "question": "A project team is working on an agile software development project. The project manager is concerned  that the virtual team may not be as effective as a colocated team at headquarters. Which two actions  should the project manager leverage to ensure the team  is  meeting performance expectations? (Choose two)   PMP Test Bank",
+      "options": [
+        "Utilize a web -based kanban board.",
+        "Require a monthly individual status report.",
+        "Implement time -keeping software for team members.",
+        "Task functional managers to drive accountability.",
+        "Hold daily virtual meetings to review progress."
+      ],
+      "correctAnswer": [
+        0,
+        4
+      ],
+      "explanation": "1- Hold dally virtual meetings to review progress.  \n2- Utilize a web -based kanban board.  \nQuestion (153 ]  \nA project manager is leading a product feature rollout that will gain more subscribers for a video -\nstreaming application. During the backlog grooming phase, the business stakeholders were unable to \nunderstand the feature integration with the product and ra ised \nconcerns. What can the project manager do to demonstrate the feature integration?  \na) Create a task for the iteration review and add it to the backlog.  \nb) Include the business stakeholders in the iteration review.  \nc) Review the backlog in detail with the business stakeholders.  \nd) Involve business stakeholders in the iteration retrospective.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 154,
+      "question": "]   A project manager is leading a software development project that will assist in maintenance  management for a power plant. The project manager is analyzing project performance data and trying  to forecast if the project will have any slippage in the future. What should the project manager  do?",
+      "options": [
+        "Perform schedule analysis.",
+        "Perform quality control analysis.",
+        "Perform trend analysis.",
+        "Perform root cause analysis (RCA)."
+      ],
+      "correctAnswer": [],
+      "explanation": "Trend analysis  \n* Examines project performance over time to determine if performance is improving or deteriorating.  \n* An analytical technique that uses mathematical models to forecast future outcomes based on \nhistorical results",
+      "domain": "General"
+    },
+    {
+      "id": 155,
+      "question": "A project is about to start with a global project team. Travel is not a viable option for project team  members, so most will participate virtually. What should the project manager do to engage the team?   PMP Test Bank",
+      "options": [
+        "Have one -on-one meetings with team members to improve communication.",
+        "Ask human resources (HR) for team -building recommendations.",
+        "Schedule weekly team meetings to encourage collaboration.",
+        "Invest in a virtual collaboration/colocation environment. e)"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "f) Invest in a virtual collaboration/colocation environment.",
+      "domain": "Resource"
+    },
+    {
+      "id": 156,
+      "question": "A project manager has just received communication from an operational functional manager to  complete an additional scope item for a project that was formally closed a few weeks ago. The scope  looks relatively small and simple to handle as part of the daily   operations activity. How should the project manager deal with this request?",
+      "options": [
+        "Confirm that the budget and resources are available to execute the work request.",
+        "Evaluate the nature of the request and plan communication accordingly.",
+        "Submit a change request and allocate the budget and resources needed for execution.",
+        "Check the alternative resources available in the organization for the request."
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Evaluate the nature of the request and plan communication accordingly.",
+      "domain": "Scope"
+    },
+    {
+      "id": 157,
+      "question": "An urgent meeting has been established with the project team to discuss the cause of some quality  issues that are preventing delivery to the client. The product owner recommends a root cause analysis  (RCA). What should the project lead do?",
+      "options": [
+        "Discuss the product owner's recommendations with the team and implement the agreed -on solutions.",
+        "Discuss the recommendations with the test manager and request better quality control.",
+        "Facilitate the meeting so anyone can share their ideas and is heard during the session.",
+        "Allow the team to self -organize so one of the resources can lead the team to achieve consensus."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Discuss the product owner's recommendations with the team and implement the agreed -on solutions.",
+      "domain": "Agile"
+    },
+    {
+      "id": 158,
+      "question": "A team realizes that there is no access to data that the project depends on to complete the current  iteration. This dependency was known; however, the team is unsure of the available options to remove  this obstacle. What should the project manager do next?",
+      "options": [
+        "Move the dependent task to the next iteration",
+        "Escalate the issue to the project sponsor.",
+        "Guide the team to determine alternatives.",
+        "Escalate the issue to the company's IT manager."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "PMP Test Bank  \n Guide the team to determine alternatives.",
+      "domain": "Agile"
+    },
+    {
+      "id": 159,
+      "question": "]   A project manager is leading a project when a key stakeholder requests additional work that is not in the  scope. The stakeholder is also concerned that the project sponsors may not approve and fund the  additional change in scope. What should the project ma nager   do first?",
+      "options": [
+        "Evaluate the cost of the additional requested work.",
+        "Evaluate the impact and submit a change request.",
+        "Discuss the requested change with the sponsor.",
+        "Discuss the requested change with the team."
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Evaluate the impact and submit a change request.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 160,
+      "question": "A critical project milestone was missed because one of the team members did not complete their tasks  on time. This resulted in a heated discussion during a demonstration for the end users. What should the  project manager do next?",
+      "options": [
+        "Escalate the performance issue to the team member's functional manager.",
+        "Discuss the issue with the team member in a one -on-one meeting.",
+        "Ask the team member to justify the delay during a team meeting.",
+        "Review the human resources (HR) policies for relevant corrective actions."
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Discuss the Issue with the team member in a one -on-one meeting.",
+      "domain": "Schedule"
+    },
+    {
+      "id": 161,
+      "question": "A project manager is in the process of closing out a project and has been asked by the project  management office (PMO) to confirm that the transfer of knowledge to the operations team for support  operations has been successfully completed. Which technique   should the project manager apply to verify the knowledge transfer?",
+      "options": [
+        "Brainstorming",
+        "Meetings",
+        "Expert judgment",
+        "Regression analysis e)"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "f) Meetings",
+      "domain": "Resource"
+    },
+    {
+      "id": 162,
+      "question": "A company is about to start a complex research project. Due to the level of uncertainty, the project  manager recommends the use of a hybrid approach; however, the organization only has experience with  PMP Test Bank    predictive projects. How can the project manager strategize the use of a hybrid approach to the  organization?",
+      "options": [
+        "Present the benefits of a hybrid approach to key stakeholders to get their support.",
+        "Create a project change request to execute the project using a hybrid approach.",
+        "Send a letter to the project management office (PMO) requesting to use a hybrid approach.",
+        "Submit a notification to the project team confirming they will be using a hybrid approach on the project."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Present the benefits of a hybrid approach to key stakeholders to get their support.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 163,
+      "question": "A project is in the start -up phase of the project life cycle. The project team consists of 20 people from  five different countries. The project team is scheduled to have quarterly face -to-face meetings.  However, due to unforeseen circumstances, no face -to-face meetings can occur. The project manager is  concerned that the team may not be able to fulfill their individual roles without face -to-face meetings.   What should the project manager do in this situation?",
+      "options": [
+        "Utilize virtual teams for meetings and deliverables.",
+        "Review the risk register for this unforeseen circumstance.",
+        "Use the contingency reserve and subcontract the work.",
+        "Ask for an extension of time on the project deliverables."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "Utilize virtual teams for meetings and deliverables.",
+      "domain": "Schedule"
+    },
+    {
+      "id": 164,
+      "question": "]   An oil and gas project started without having acquired full funding for the project. The remaining funds  were to be acquired during project execution. The acquisition of the remaining funds was delayed  several months, resulting in a suspension of work by a ll contractors.   What should the project manager have done to prevent this from happening?",
+      "options": [
+        "Ensured the project team monitored and reviewed the project risk register periodically.",
+        "Ensured the stakeholder who was providing additional funds remained interested in the project.",
+        "Ensured the stakeholder anticipated obstacles to achieving financial closure on the remaining funds",
+        "Ensured the risk was adequately assessed and mitigated by the appropriate stakeholders."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Ensured the risk was adequately assessed and mitigated by the (appropriate stakeholders.)",
+      "domain": "Risk"
+    },
+    {
+      "id": 165,
+      "question": "PMP Test Bank    An oil and gas project started without having acquired full funding for the project. The remaining funds  were to be acquired during project execution. The acquisition of the remaining funds was delayed  several months, resulting in a suspention of work by a ll contractors.   What should the project manager have done to prevent this from happening?",
+      "options": [
+        "Ensured the stakeholder who was providing additional funds remained interested in the project.",
+        "Ensured the stakeholder anticipated obstacles to achieving financial closure on the remaining funds",
+        "Ensured the risk was adequately assessed and mitigated by the appropriate stakeholders.",
+        "Ensured the project team monitored and reviewed the project risk register periodically."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Ensured the risk was adequately assessed and mitigated by the appropriate stakeholders.",
+      "domain": "Risk"
+    },
+    {
+      "id": 166,
+      "question": "]   A company is interested in reducing production costs in one of its production lines. When the project  charter was about to be approved, one of the key stakeholders questioned the project's value and  caused a delay in the approval. What should the project   manager have done to avoid this setback?",
+      "options": [
+        "Detailed the project charter.",
+        "Assessed feasibility and impacts.",
+        "Developed benchmarking",
+        "Analyzed stakeholders."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "The correct answer Is: Analyzed stakeholders.  \nThe project manager should have analyzed stakeholders to know their expectations and potential \nimpact on the project from the outset.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 167,
+      "question": "During an agile project, a project manager lost one of the resources, and at the same time, uncovered  new requirements, which were added to the backlog. What should the project manager do next?",
+      "options": [
+        "Reevaluate the scope of the current iteration to keep the same velocity and timeline.",
+        "Reevaluate the project schedule as the velocity will be impacted by the loss of resources.",
+        "Reevaluate the velocity as the iteration duration will be impacted by new requirements.",
+        "Reevaluate the backlog priority with the product owner since the velocity has been impacted."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "The correct answer is: Reevaluate the scope of the current iteration to keep the same velocity and \ntimeline.",
+      "domain": "Agile"
+    },
+    {
+      "id": 169,
+      "question": "]   A project manager is working as a servant leader for a pilot project to adopt agile practices. After three  sprints, the team demos the product to the main stakeholders but receives negative feedback about the  product's features.   The team feels that all the features met the acceptance criteria defined by the product owner and does  not understand what went wrong.   How should the project manager mitigate the product rejection?",
+      "options": [
+        "Share the product backlog for the main stakeholders to review in advance",
+        "Create dedicated sprints to implement feature fixes for the rejected ones.",
+        "Ask the project sponsor to evaluate the assignment of a new product owner.",
+        "Engage the main stakeholders in the upcoming sprint review sessions."
+      ],
+      "correctAnswer": [],
+      "explanation": "Engage the main stak eholders in the upcoming sprint review sessions.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 170,
+      "question": "]   A project manager is assigned to work on a complex and innovative project. The technology being used  and developed is new and complicated, and most of the stakeholders are unfamiliar with it.   Which approach should the project manager use as a servant leader?",
+      "options": [
+        "Contact the project sponsor to get those stakeholders removed from the project",
+        "Ask stakeholders to find and self -fund education about this new technology.",
+        "Escalate the issue with upper management to find a novel solution for this situation.",
+        "Allocate resources to provide training about the new technology to the stakeholders."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Allocate resources to provide training about the new technology to the stakeholders.   \nPMP Test Bank  \n Question (171]  \nA company wants to be a pioneer in its industry and has announced the launch date of a new innovative \nproduct. After the first sprint planning, the team realizes that it is not possible to deliver all the features \nin the required time.  \nWhat should the project manager do to ensure success?  \na) Ask the customer to reduce the backlog to meet the launch date.  \nb) Schedule a meeting with the stakeholders to review the contingency plan.  \nc) Assist the team in defining a minimum viable product (MVP) by the launch date.  \nd) Increase the capacity of the team to deliver the completed backlog on time.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 172,
+      "question": "]   An agile project will be delivered to a client based on a fixed price in cryptocurrency. Due to the volatility  of cryptocurrency, both parties have agreed to adjust the scope to the value of the cryptocurrency at  the end of every Iteration and halt the pro ject when the agreed price Is reached.   Which approach should be used in this situation?",
+      "options": [
+        "An incremental approach with a minimum viable product (MVP).",
+        "A predictive approach with short phases.",
+        "An iterative approach starting with the highest value epic.",
+        "A flow -based approach starting with the smallest stories."
+      ],
+      "correctAnswer": [
+        0
+      ],
+      "explanation": "An Incremental approach with a minimum viable product (MVP).",
+      "domain": "Agile"
+    },
+    {
+      "id": 173,
+      "question": "]   A project team is preparing a report for the stakeholders. The team gathers and collates a large amount  of data to be included in the status report. What should the project manager do next",
+      "options": [
+        "Ensure the team follows standard operating procedures (SOP) for creating a stakeholder report",
+        "Instruct the team to conduct a meeting with the stakeholders before finalizing the report.",
+        "Instruct the team to make only a graphical representation of all the data for the report.",
+        "Instruct the team to analyze and interpret the data before including it in the report. PMP Test Bank"
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Instruct the team to analyze and interpret the data before including it in the report.  \nyou need to convert the LARGE AMOUNT OF Data to useful Information aligned with what the \nstakeholder expected to see.. for that analyzing the data will be required before adding it to the report.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 174,
+      "question": "]   A project manager is leading an electrical project that spans five towns. The project manager is informed  by the team that one of the towns is not allowing the team to work there even though the town was  included in stakeholder engagements before the start  of the project. What should the project manager  do?",
+      "options": [
+        "Instruct the team to move to the next town and continue the project to avoid further delays.",
+        "Change the project scope and seek approval to exclude this town from the overall project.",
+        "Engage with the town's authorities to discuss the reason for the change in commitment and agree on a solution.",
+        "Retrieve all minutes of stakeholder engagements and send to the town as a reminder of their commitment to the project."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Engage with the town's authorities to discuss the reason for the change in commitment and agree on a \nsolution.  \nThe best course of action for the project manager in this situation would be Engage with the town's \nauthorities to discuss the reason for the change in commitment and agree on a solution. Engaging with \nthe town's authorities can help the project manager un derstand why the town is not allowing the team \nto work there and find a solution that is acceptable to both parties. it is possible that there has been a \nchange in the town's circumstances that has led to the change in commitment, and this needs to be \nunde rstood and addressed.",
+      "domain": "Stakeholder"
+    },
+    {
+      "id": 175,
+      "question": "An organization is struggling to start an important project. The project manager has identified that the  scope definition is the main item preventing the project from starting. Although most of the scope items  are defined and agreed upon among the stakehol ders, there are a few items that are hard to grasp and  very complex to define at this stage.   What should the project manager do?",
+      "options": [
+        "Maintain stakeholder momentum in working on the scope definition until a full detailed scope is achieved prior to starting the project.",
+        "Propose that the well -defined scope items be delivered using a predictive approach and use an agile approach to deal with the complex items.",
+        "Recommend spitting the project into two smaller projects in order to work exclusively in an agile environment without interference from a predictive approach.",
+        "Update the risk register and escalate the issue to the project management office (PMO), requesting more resources be added to help define the project scope. PMP Test Bank"
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "The correct answer Is: Propose that the well -defined scope Items be delivered using a predictive \napproach and use an agile approach to deal with the complex Items.  \nKeyword: most of the scope items are defined - a few items that are hard to grasp and very complex.",
+      "domain": "Agile"
+    },
+    {
+      "id": 176,
+      "question": "A new team member on a self -organizing team is finding it difficult to deliver due to the new technology  being used in the project. What should the project manager do in this situation?",
+      "options": [
+        "Request the team member to move to another team.",
+        "Include the team member in an improvement program through a human resources (HR) request.",
+        "Mentor the team member and provide the necessary training.",
+        "Delegate other team members to complete this team member's tasks."
+      ],
+      "correctAnswer": [
+        2
+      ],
+      "explanation": "Mentor the team member and provide the necessary training.",
+      "domain": "Resource"
+    },
+    {
+      "id": 177,
+      "question": "An agile team is required to address a technical, complex requirement that has no visual deliverable to  show the customer. What guidance should the product manager provide to improve the requirement  development?",
+      "options": [
+        "Reprioritize the product backlog by lowering the priority of the complex activity, so it will be worked on later in the project.",
+        "Discuss this with the team and reprioritize the backlog to deliver maximum value by including a portion of the complex work.",
+        "Inform the customer that there will not be any deliverable due to the complexity involved in the requirement.",
+        "Allow the team to focus and complete the complex work because it will reduce the risk of finding issues later in the project."
+      ],
+      "correctAnswer": [
+        1
+      ],
+      "explanation": "Discuss this with the team and reprioritize the backlog to deliver maximum value by including a portion \nof the complex work.  \nIn this situation, the PRODUCT MANAGER should discuss the technical, complex requirement with the \nteam and reprioritize the backlog to deliver maximum value by including a portion of the complex work. \nThis approach will allow the team to focus on deliverin g the most important features and functionality \nto the customer while also addressing the complex requirement. The product manager should also work \nwith the team to identify ways to deliver visual representations of the complex work to the customer, \nsuch a s diagrams, flowcharts, or mock -ups. It is Important not to lower the priority of the complex \nactivity because it will increase the risk of finding issues later in the project and not to inform the \ncustomer that there will not be any deliverable due to the  complexity involved in the requirement \nbecause it could create dissatisfaction with the product.  \nPMP Test Bank",
+      "domain": "Risk"
+    },
+    {
+      "id": 178,
+      "question": "]   During a sprint, one of the team members found an issue. According to the team member and the  product owner, the issue has a higher level of importance than the other features of the sprint, but is  not a roadblock to completing it. What should the project lead ask the project team do?",
+      "options": [
+        "Address this issue only as it has a higher priority than the remaining features of the same sprint.",
+        "Avoid the temptation to make any changes and address the issue in the next sprint.",
+        "Submit the issue to the change control board (CCB) to evaluate and formally approve a plan to address it.",
+        "Follow the sprint plan by delivering the features established for the sprint and prioritize the issue in the backlog."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Follow the sprint plan by delivering the features established for the sprint and prioritize the Issue in the \nbacklog.",
+      "domain": "Agile"
+    },
+    {
+      "id": 179,
+      "question": "]   In order to increase a project's profit margin, the project manager and subject matter experts (SMEs)  agreed to select the oldest model of a specific machine available in the market. When the machine  reached its destination country, it was blocked by custo ms authorities who restricted the import of this  machine model. What should the project manager have done to prevent this from happening?",
+      "options": [
+        "Ensured that the SMEs correctly defined the project scope and the machine model.",
+        "Ensured the project sponsor provided enough funding to purchase the latest version of the machine.",
+        "Ensured that the technical team researched and selected the latest model of the machine.",
+        "Ensured that regulatory compliance was considered in the quality management plan."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Ensured that regulatory compliance was considered in the quality management plan",
+      "domain": "Quality"
+    },
+    {
+      "id": 180,
+      "question": "A healthcare company is in the process of deploying an innovative healthcare solution globally. The  project team has completed a limited release. The stakeholders have raised concerns about global  healthcare guidelines and risks. What should the project ma nager do next?",
+      "options": [
+        "Evaluate lessons learned from similar projects prior to deployment.",
+        "Conduct a feasibility analysis of deploying the solution globally.",
+        "Perform a qualitative risk analysis on the identified project risks.",
+        "Review compliance and regulatory requirements with stakeholders."
+      ],
+      "correctAnswer": [
+        3
+      ],
+      "explanation": "Since stakeholders have raised concerns about global healthcare guidelines and risks, the project \nmanager should Review compliance and regulatory requirements with stakeholders.",
+      "domain": "Risk"
+    }
+  ]
+}
