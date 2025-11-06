@@ -1,0 +1,21 @@
+{
+  "id": "unique-exam-id",
+  "name": "Your Exam Name Here",
+  "totalQuestions": 10,
+  "timeLimit": 20,
+  "questions": [
+    {
+      "id": 1,
+      "question": "Your question text here?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Explanation of why this is the correct answer and why other options are incorrect.",
+      "domain": "Process"
+    }
+  ]
+}
